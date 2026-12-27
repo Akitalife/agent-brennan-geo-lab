@@ -38,7 +38,7 @@ No network or credentials are required for the validator. The blank CSVs are tem
 
 ## Contribute and follow
 
-If the research is useful, **star this repository** to bookmark it and help others discover it. Independent replications and corrections are more valuable than popularity metrics. See [research review issue](https://github.com/Akitalife/Akitalife/issues/1) for contributions; do not submit private information or full provider answers.
+If the research is useful, **star this repository** to bookmark it and help others discover it. Independent replications and corrections are more valuable than popularity metrics. Read the [contribution guide](CONTRIBUTING.md) and [open a research feedback issue](https://github.com/Akitalife/agent-brennan-geo-lab/issues/new/choose) to report methodological concerns, reproducibility issues or ideas. Existing study discussions remain in the [research review issue](https://github.com/Akitalife/Akitalife/issues/1). Do not submit private information or full provider answers.
 
 This is a public research companion, not the proprietary application source. No claims of universal rankings, causal effects, provider endorsement or peer review are implied. Collection is ongoing; published results are versioned and limitations remain visible.
 
