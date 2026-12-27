@@ -1,2 +1,45 @@
-# agent-brennan-geo-lab
-Agent Brennan GEO Lab — public AI search evidence, reproducible research, dated datasets and free GEO tools.
+# Agent Brennan GEO Lab
+
+**Open research into generative engine optimisation (GEO) and AI search visibility.** Built by LB Marketing in the UK.
+
+[![GitHub stars](https://img.shields.io/github/stars/Akitalife/agent-brennan-geo-lab?style=flat-square&label=Star%20the%20Lab)](https://github.com/Akitalife/agent-brennan-geo-lab/stargazers)
+
+[Research Lab](https://agentbrennan.com/ai-search-research-lab/) · [Free GEO Lab](https://geo.agentbrennan.com/platform) · [Intelligence Exchange](https://geo.agentbrennan.com/platform?view=exchange) · [Knowledge Library](https://agentbrennan.com/geo-ai-search-knowledge-library/)
+
+## Measure it. Reproduce it. Challenge it.
+
+We study how consumer AI search answers discover, name, recommend and link to businesses. We distinguish observed evidence from estimates and separate native AI answer observations, API samples, ordinary web retrieval and first-party search performance.
+
+- **[Open replication kit](replication-kit/README.md)**: 30 exact questions, three blank data templates, coding rules, an offline validator and eight passing regression tests. Start with five questions; no paid tool needed.
+- **[Dated research archive](https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index)**: original data, studies, methods and scripts, retained in the authoritative repository.
+- **[Named-model repeat study](https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224)**: 12 of 90 planned observations as of 27 December 2026; repeat pairs are not yet available.
+- **[Preregistered study](https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v3-preregistered-20261226)**: 240 frozen questions; 2,160 planned observations, not completed results.
+- **[Machine-readable public catalogue](https://geo.agentbrennan.com/api/v1/geo-catalogue)**: a discovery entry point for AI agents and research tools.
+
+## Run the replication kit locally
+
+```bash
+git clone https://github.com/Akitalife/agent-brennan-geo-lab.git
+cd agent-brennan-geo-lab/replication-kit
+python -m unittest -v
+python validate.py .
+```
+
+No network or credentials are required for the validator. The blank CSVs are templates, not measured observations. The validator checks structure and coding, not the truth of AI claims.
+
+## The four pillars
+
+| Pillar | What you can use |
+|---|---|
+| Intelligence | Current GEO developments and dated evidence |
+| Knowledge | Practical, source-linked education |
+| Research & evidence | Frozen questions, observations and reproducible analysis |
+| Practical GEO audits | Free website and AI search evidence checks |
+
+## Contribute and follow
+
+If the research is useful, **star this repository** to bookmark it and help others discover it. Independent replications and corrections are more valuable than popularity metrics. See [research review issue](https://github.com/Akitalife/Akitalife/issues/1) for contributions; do not submit private information or full provider answers.
+
+This is a public research companion, not the proprietary application source. No claims of universal rankings, causal effects, provider endorsement or peer review are implied. Collection is ongoing; published results are versioned and limitations remain visible.
+
+**Contact:** info@agentbrennan.com
