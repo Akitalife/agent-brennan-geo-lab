@@ -2,7 +2,7 @@
 
 **Open research into generative engine optimisation (GEO) and AI search visibility.** Built by LB Marketing in the UK.
 
-[![GitHub stars](https://img.shields.io/github/stars/Akitalife/agent-brennan-geo-lab?style=flat-square&label=Star%20the%20Lab)](https://github.com/Akitalife/agent-brennan-geo-lab/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/Akitalife/agent-brennan-geo-lab?style=flat-square&label=Star%20the%20Lab)](https://github.com/Akitalife/agent-brennan-geo-lab)
 
 [Research Lab](https://agentbrennan.com/ai-search-research-lab/) · [Free GEO Lab](https://geo.agentbrennan.com/platform) · [Intelligence Exchange](https://geo.agentbrennan.com/platform?view=exchange) · [Knowledge Library](https://agentbrennan.com/geo-ai-search-knowledge-library/)
 
