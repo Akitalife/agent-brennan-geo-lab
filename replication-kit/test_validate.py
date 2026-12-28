@@ -139,5 +139,9 @@ class TestValidation(unittest.TestCase):
             validate(self.root)
 
 
+    def test_synthetic_example(self):
+        validate(Path(__file__).resolve().parent / "examples" / "synthetic")
+
+
 if __name__ == "__main__":
     unittest.main()

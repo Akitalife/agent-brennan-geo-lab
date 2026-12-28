@@ -1,0 +1,16 @@
+run_id,question_id,question,surface,visible_model,search_mode,session,region,observed_utc,wave,status,entity_coverage,inline_coverage,source_coverage,notes
+demo-1-L01,L01,"Which companies repair flat roofs in Tunbridge Wells, Kent?",Synthetic surface,Example model,search,fresh,UK,2026-12-01T10:01:00Z,1,completed,complete,complete,complete,Synthetic example
+demo-1-L02,L02,"Which companies offer mobile car valeting in Reading, Berkshire?",Synthetic surface,Example model,search,fresh,UK,2026-12-01T10:02:00Z,1,completed,complete,complete,complete,Synthetic example
+demo-1-L03,L03,"Which companies offer home window cleaning in Guildford, Surrey?",Synthetic surface,Example model,search,fresh,UK,2026-12-01T10:03:00Z,1,completed,complete,complete,complete,Synthetic example
+demo-1-L04,L04,Which companies offer domestic removal services in Bristol?,Synthetic surface,Example model,search,fresh,UK,2026-12-01T10:04:00Z,1,completed,complete,complete,complete,Synthetic example
+demo-1-L05,L05,Which companies offer upholstery cleaning in Southampton?,Synthetic surface,Example model,search,fresh,UK,2026-12-01T10:05:00Z,1,completed,complete,complete,complete,Synthetic example
+demo-2-L01,L01,"Which companies repair flat roofs in Tunbridge Wells, Kent?",Synthetic surface,Example model,search,fresh,UK,2026-12-02T10:01:00Z,2,completed,complete,complete,complete,Synthetic example
+demo-2-L02,L02,"Which companies offer mobile car valeting in Reading, Berkshire?",Synthetic surface,Example model,search,fresh,UK,2026-12-02T10:02:00Z,2,completed,complete,complete,complete,Synthetic example
+demo-2-L03,L03,"Which companies offer home window cleaning in Guildford, Surrey?",Synthetic surface,Example model,search,fresh,UK,2026-12-02T10:03:00Z,2,completed,complete,complete,complete,Synthetic example
+demo-2-L04,L04,Which companies offer domestic removal services in Bristol?,Synthetic surface,Example model,search,fresh,UK,2026-12-02T10:04:00Z,2,partial,partial,unassessed,partial,Synthetic example
+demo-2-L05,L05,Which companies offer upholstery cleaning in Southampton?,Synthetic surface,Example model,search,fresh,UK,2026-12-02T10:05:00Z,2,completed,complete,complete,complete,Synthetic example
+demo-3-L01,L01,"Which companies repair flat roofs in Tunbridge Wells, Kent?",Synthetic surface,Example model,search,fresh,UK,2026-12-03T10:01:00Z,3,completed,complete,complete,complete,Synthetic example
+demo-3-L02,L02,"Which companies offer mobile car valeting in Reading, Berkshire?",Synthetic surface,Example model,search,fresh,UK,2026-12-03T10:02:00Z,3,completed,complete,complete,complete,Synthetic example
+demo-3-L03,L03,"Which companies offer home window cleaning in Guildford, Surrey?",Synthetic surface,Example model,search,fresh,UK,2026-12-03T10:03:00Z,3,completed,complete,complete,complete,Synthetic example
+demo-3-L04,L04,Which companies offer domestic removal services in Bristol?,Synthetic surface,Example model,search,fresh,UK,2026-12-03T10:04:00Z,3,completed,complete,complete,complete,Synthetic example
+demo-3-L05,L05,Which companies offer upholstery cleaning in Southampton?,Synthetic surface,Example model,search,fresh,UK,2026-12-03T10:05:00Z,3,quota,unassessed,unassessed,unassessed,Synthetic quota limit

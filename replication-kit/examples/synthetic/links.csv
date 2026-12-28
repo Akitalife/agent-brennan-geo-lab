@@ -1,0 +1,26 @@
+run_id,kind,ordinal,exact_href,display_label
+demo-1-L01,inline,1,https://service1.example.test/,Demo
+demo-1-L01,source_card,1,,Service 1 directory
+demo-1-L02,inline,1,https://service2.example.test/,Demo
+demo-1-L02,source_card,1,,Service 2 directory
+demo-1-L03,inline,1,https://service3.example.test/,Demo
+demo-1-L03,source_card,1,,Service 3 directory
+demo-1-L04,inline,1,https://service4.example.test/,Demo
+demo-1-L04,source_card,1,,Service 4 directory
+demo-2-L01,inline,1,https://service1.example.test/,Demo
+demo-2-L01,source_card,1,,Service 1 directory
+demo-2-L02,inline,1,https://service2.example.test/,Demo
+demo-2-L02,source_card,1,,Service 2 directory
+demo-2-L03,inline,1,https://service3.example.test/,Demo
+demo-2-L03,source_card,1,,Service 3 directory
+demo-2-L04,source_card,1,,Service 4 directory
+demo-2-L05,inline,1,https://service5.example.test/,Demo
+demo-2-L05,source_card,1,,Service 5 directory
+demo-3-L01,inline,1,https://service1.example.test/,Demo
+demo-3-L01,source_card,1,,Service 1 directory
+demo-3-L02,inline,1,https://service2.example.test/,Demo
+demo-3-L02,source_card,1,,Service 2 directory
+demo-3-L03,inline,1,https://service3.example.test/,Demo
+demo-3-L03,source_card,1,,Service 3 directory
+demo-3-L04,inline,1,https://service4.example.test/,Demo
+demo-3-L04,source_card,1,,Service 4 directory
