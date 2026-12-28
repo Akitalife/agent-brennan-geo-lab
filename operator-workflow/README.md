@@ -1,0 +1,64 @@
+# GEO Operator Workflow
+
+A free, operator-owned companion to [Agent Brennan GEO Lab](https://geo.agentbrennan.com/platform) and its production [MCP v3 connector](https://geo.agentbrennan.com/mcp/v3).
+
+It turns one approved website audit into a bounded workflow: **plan → approve → execute → verify → export**, then recommends a recovery step for each unmeasured surface. The workflow writes three local artefacts, not edits to a customer website. The existing ChatGPT app remains read-only. No consumer-account automation, unattended paid provider calls, automatic publishing or ranking promises.
+
+## How to use
+
+Python 3.11+; no account or API key needed for the public connector. Install dependencies only for the optional remote-run command:
+
+```bash
+python -m pip install -r requirements.txt
+python workflow.py plan my-audit example.com --question "Which UK providers offer online appointment booking software for small businesses?" --mode automatic
+```
+
+Planning requires no network. Inspect the exact public question, domain, collection mode and plan SHA-256. The runner sends the approved scope to the existing GEO service. Do not include personal, confidential or authentication data.
+
+```bash
+python workflow.py run my-audit --approve <displayed-plan-hash> --approve-live
+```
+
+The default mode is `supplied_only` (remote audit uses only supplied evidence and makes no provider requests); provide a JSON object with `observations`, `pages` and/or `planned_queries` using the MCP's current schemas through `--evidence path.json`. Remote execution still contacts the GEO MCP server. Automatic collection requires an additional explicit flag and uses the current shared free provider safeguards. The tool does not give model-level consumer account control or guarantee free capacity.
+
+Already have an exported structured GEO audit report? Use an operator-approved local plan with the corresponding domain and mode:
+
+```bash
+python workflow.py review my-audit /path/to/report.json --approve <displayed-plan-hash>
+```
+
+Planning and local review need only Python's standard library; **no network**. This verifies structure and scope, not the authenticity of an independently supplied report. The receipt records local import, not a remote call.
+
+## Outputs and recovery
+
+- `plan.json` fixes scope and permissions.
+- `attempt.json` is written before dispatch; an ambiguous failure cannot silently trigger another call.
+- `report.json` keeps the structured response locally; do not publish it automatically.
+- `actions.csv` contains the report's actual website findings, proposed actions and verification instructions (spreadsheet formula injection guarded).
+- `receipt.json` includes checksums, observed/unmeasured sections, and corrective next steps. A checksum detects later differences, but is not a cryptographic signature from a provider.
+
+Successful reruns of the same folder verify the persisted files without further provider calls. If only the report exists with its matching attempt record, exports can resume locally; unexpected partial/corrupt outputs stop rather than regenerate or re-call silently. If an execution may have reached the server but no report was saved, inspect manually and create a **new** approved plan only when appropriate.
+
+## Capability boundaries
+
+| Area | Implemented evidence |
+|---|---|
+| Action | Actual MCP request and local report/checklist/receipt file creation |
+| Autonomy and planning | One scoped audit, conditional recovery choices and final evidence validation |
+| Reliability | Fixed scope, no duplicate retries, integrity checks, fail-closed mismatch handling |
+| Adaptation | Explicit missing-measurement recovery steps, local review and resume |
+| Operator control | Plan preview, digest approval, no paid fallback, user-owned local outputs |
+| Interoperability | Public MCP 1.29.0 client, JSON and CSV. Works outside ChatGPT |
+| Safety | No website edits, payment, publication, credential collection or hidden retries |
+
+This is a domain-limited workflow, not an autonomous operator over a customer's website. The hosted MCP implementation may attempt multiple distinct free providers within its own bounded audit. The companion itself dispatches at most one audit call per approved plan. It does not change the published MCP tool schemas.
+
+## Verification
+
+```bash
+python -m unittest -v
+```
+
+Twelve local regression tests pass, covering scope/approval, live opt-in, ambiguous execution, missing evidence, inconsistent responses, local import, resumption and export integrity. On 28 December 2026, the actual live MCP connector returned a supplied-only audit for agentbrennan.com; the companion successfully reviewed that structured report and exported a local receipt. It correctly reported all surfaces unmeasured rather than inventing data. The direct SDK transport was not independently tested end-to-end from the development environment because its SOCKS dependency was unavailable; requirements include the optional SOCKS transport dependency for users who need it. No claim of an independent directory score increase.
+
+Do not commit or share your own audit directories without reviewing them. All report material stays on the operator's machine unless they deliberately share it.
