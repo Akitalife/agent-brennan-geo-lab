@@ -18,6 +18,15 @@ class TestValidation(unittest.TestCase):
     def test_wrong_prompt(self):
         self.o[2]="changed"; self.row("observations.csv",self.o)
         with self.assertRaises(ValueError): validate(self.root)
+    def test_blank_run_id(self):
+        for value in ("", "   ", "\t"):
+            with self.subTest(value=value):
+                self.o[0] = value
+                self.row("observations.csv", self.o)
+                with self.assertRaises(ValueError):
+                    validate(self.root)
+                (self.root / "observations.csv").write_text(FIELDS["observations.csv"] + "\n", encoding="utf-8")
+
     def test_duplicate(self):
         self.row("observations.csv",self.o); self.row("observations.csv",self.o)
         with self.assertRaises(ValueError): validate(self.root)

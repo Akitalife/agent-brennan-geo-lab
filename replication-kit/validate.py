@@ -29,7 +29,7 @@ def validate(root):
     statuses = {"completed", "partial", "unavailable", "quota", "error"}
     for o in read(root, "observations.csv"):
         i = o["run_id"]
-        if not i or i in runs or o["question_id"] not in frozen or frozen[o["question_id"]] != o["question"]:
+        if not i.strip() or i in runs or o["question_id"] not in frozen or frozen[o["question_id"]] != o["question"]:
             raise ValueError(f"{i}: duplicate/missing ID or non-frozen question")
         if o["status"] not in statuses or any(o[k] not in coverage for k in ("entity_coverage","inline_coverage","source_coverage")):
             raise ValueError(f"{i}: invalid status or coverage")
