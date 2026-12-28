@@ -27,6 +27,12 @@ class TestValidation(unittest.TestCase):
                     validate(self.root)
                 (self.root / "observations.csv").write_text(FIELDS["observations.csv"] + "\n", encoding="utf-8")
 
+    def test_status_diagnostic(self):
+        self.o[10] = "complete"
+        self.row("observations.csv", self.o)
+        with self.assertRaisesRegex(ValueError, "observations.csv:2 .*r1.*status.*complete.*expected completed"):
+            validate(self.root)
+
     def test_duplicate(self):
         self.row("observations.csv",self.o); self.row("observations.csv",self.o)
         with self.assertRaises(ValueError): validate(self.root)
