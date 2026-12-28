@@ -68,3 +68,15 @@ Do not commit or share your own audit directories without reviewing them. All re
 The production MCP audit now returns `evidence_status.workflow` with scope validation, web/AI/page collection decisions, prioritisation, measurement status, verification guidance and operator controls. Automatic runs explicitly distinguish reusing supplied observations from attempting bounded web and AI collection or inspecting public pages. The trace describes actual branches, not internal model reasoning or counted provider calls. The public catalogue and `llms.txt` link the companion.
 
 A production `supplied_only` smoke check on 28 December returned `validate_scope: accepted`, web/AI/website `supplied_only` and `unmeasured`, prioritisation with zero evidence-backed actions, and `verify_scope: unavailable`. This is an intentional no-evidence check, not a failed audit of the website and not a visibility measurement. No provider calls, edits or publication were made. In the backend regression suite 248 tests ran: 247 passed and one existing test was skipped. The tests cover actual branch decisions, no network collection in supplied-only mode and the unchanged 12-tool/21-tool manifests. These are operator-run tests, not independent uptime or SLA evidence.
+
+### Adaptive specialist investigation and matched verification
+
+The bounded website inspection now checks a candidate's actual HTML before deciding whether it is suitable. A positively identified 404/410, non-HTML response, or low topical title/heading match can trigger a different strategy: inspect the same site's homepage once and discover actual matching internal links. At most three candidate attempts and 20 seconds are allowed, including duplicate redirects; access denials, security walls, rate limiting and an unconfirmed robots policy cause the strategy to stop, never to route around the restriction. Exact buyer question and surface remain unchanged. No extra provider calls, paid fallback or edits. The audit returns the actual investigation events and a separate verification plan; the web dashboard displays the page strategy in a disclosure. Synthetic recovery and denial scenarios are regression tests, not customer results.
+
+After making an owner-approved change and rerunning the same exact buyer question, compare the two locally retained structured automatic audit reports:
+
+```bash
+python verify_changes.py baseline/report.json latest/report.json comparison.json
+```
+
+The comparator pairs exact site, query, later dates and exact public URL, checks actual observed HTTP and HTML values and leaves missing values unmeasured. It can distinguish a previous HTTP error from returned HTML, or verify that a prior missing heading, title or observed noindex directive no longer appears. Other changes are reported as differences, not automatically as improvements. It does not establish causal impact, rankings or citations. Six comparison tests bring the companion suite to 18. No network, credentials, automatic website edits or publication.
