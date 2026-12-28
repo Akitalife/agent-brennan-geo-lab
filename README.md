@@ -10,6 +10,7 @@
 
 We study how consumer AI search answers discover, name, recommend and link to businesses. We distinguish observed evidence from estimates and separate native AI answer observations, API samples, ordinary web retrieval and first-party search performance.
 
+- **[GEO Operator Workflow](operator-workflow/README.md)**: approve a scoped audit, run the existing MCP once, validate measured/unmeasured evidence, export an operator-owned JSON report, action CSV and integrity receipt; resume without duplicate requests. Existing ChatGPT app remains read-only.
 - **[Open replication kit](replication-kit/README.md)**: 30 exact questions, three blank data templates, coding rules, an offline validator and eight passing regression tests. Start with five questions; no paid tool needed.
 - **[Dated research archive](https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index)**: original data, studies, methods and scripts, retained in the authoritative repository.
 - **[Named-model repeat study](https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224)**: 12 of 90 planned observations as of 27 December 2026; repeat pairs are not yet available.
