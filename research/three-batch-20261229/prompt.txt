@@ -1,0 +1,28 @@
+I am conducting UK GEO research on how AI search discovers, cites and recommends businesses. Use live web search for each of the following 18 questions without changing their wording. Do not assume results, invent sources or favour particular businesses.
+
+For each question, return:
+1. The businesses named, in presented order.
+2. Which businesses you specifically recommend, if any, and why.
+3. The exact citation URLs supporting your answer, including the business name they relate to where clear.
+4. Any limitations or question you could not search.
+
+At the end, state the date, visible model name if known, and whether web search was actually used. Do not guess information you cannot see. Return everything in one clearly numbered, copyable response. Distinguish genuine citations from ordinary search results.
+
+S03. Which UK providers offer online appointment booking software for small businesses?
+S04. Which UK companies offer helpdesk software for small teams?
+S05. Which online invoicing software providers serve UK freelancers?
+L01. Which companies repair flat roofs in Tunbridge Wells, Kent?
+L02. Which companies offer mobile car valeting in Reading, Berkshire?
+L03. Which companies offer home window cleaning in Guildford, Surrey?
+L04. Which companies offer domestic removal services in Bristol?
+L05. Which companies offer upholstery cleaning in Southampton?
+R01. Which UK retailers sell refurbished laptops online?
+R02. Which UK retailers offer repairable backpacks online?
+R03. Which UK retailers sell reusable coffee cups online?
+R04. Which UK retailers sell adjustable standing desks online?
+R05. Which UK shops sell replacement vacuum cleaner parts online?
+P01. Which UK companies offer small business website accessibility audits?
+P02. Which UK companies provide business translation services?
+P03. Which UK companies offer ecommerce product photography?
+P04. Which UK providers offer small business IT support remotely?
+P05. Which UK companies offer data backup services for small businesses?
