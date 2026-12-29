@@ -105,3 +105,8 @@ Actual goal: confirm a public HTML page has HTTP 200, a title, exactly one H1, a
 
 
 **Scheduled verification result — 29 December 2026, 03:47 UTC:** The same previously approved GEO Blog goal completed with `goal_verified`. Two separate observations (02:31 and 03:47 UTC) confirmed the required technical checks at the same public URL. The monitor stopped its active collection at two confirmations, below its four-run ceiling; four HTTP requests were recorded in total, with £0 paid API spend. No website edits or publication occurred during the monitor run. This is maker-run live technical evidence, not an independent directory evaluation or proof of indexing, rankings or citations.
+
+
+### Current service, permissions and reliability evidence
+
+See the [dated verification and operator-control reference](./VERIFICATION.md) and [three-run regression evidence](./reproducibility-20261229.json). The reference records actual public endpoint checks, scope and pricing boundaries, reproducible local test outcomes, and explicitly distinguishes currently supported capabilities from remaining work. It is not an external score or SLA.
