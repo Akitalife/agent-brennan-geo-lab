@@ -17,6 +17,16 @@ We study how consumer AI search answers discover, name, recommend and link to bu
 - **[Preregistered study](https://github.com/Akitalife/Akitalife/tree/main/research/uk-ai-search-index/panel-v3-preregistered-20261226)**: 240 frozen questions; 2,160 planned observations, not completed results.
 - **[Machine-readable public catalogue](https://geo.agentbrennan.com/api/v1/geo-catalogue)**: a discovery entry point for AI agents and research tools.
 
+## Connect the free GEO tools to your workflow
+
+- **[ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909)** — run evidence-led website audits inside ChatGPT.
+- **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.Akitalife%2Fagent-brennan-geo)** — discover the published read-only MCP tools. The canonical endpoint is `https://geo.agentbrennan.com/mcp/v3`.
+- **[Glama connector](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo)** — inspect available tools and input definitions.
+- **[Agensi skill](https://www.agensi.io/skills/agent-brennan-geo-evidence-audit)** — explore a GEO audit workflow for compatible agents.
+- **[Product Hunt](https://www.producthunt.com/products/agent-brennan-geo)** — follow updates and share honest feedback.
+
+These are discovery and access routes, not claims of endorsement or evidence of independent usage. Agent capabilities and data access differ by client.
+
 ## Run the replication kit locally
 
 ```bash
