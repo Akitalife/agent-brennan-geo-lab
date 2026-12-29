@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "service": "Agent Brennan GEO",
+  "measurement_type": "first-party sampled public endpoint availability; not contractual SLA or continuous uptime",
+  "sample_window_utc": {
+    "start": "2026-12-29T15:20:00Z",
+    "end": "2026-12-29T15:22:59Z",
+    "precision": "approximate initial checkpoint window"
+  },
+  "checks": [
+    {
+      "id": "dashboard",
+      "url": "https://geo.agentbrennan.com/platform",
+      "status": "observed_available",
+      "http_status": 200,
+      "validation": "HTML response"
+    },
+    {
+      "id": "catalogue",
+      "url": "https://geo.agentbrennan.com/api/v1/geo-catalogue",
+      "status": "observed_available",
+      "http_status": 200,
+      "validation": "JSON parsed"
+    },
+    {
+      "id": "mcp-v3",
+      "url": "https://geo.agentbrennan.com/mcp/v3",
+      "status": "observed_available",
+      "http_status": 200,
+      "validation": "initialize HTTP 200; initialized notification 202; tools/list 200; 12 declared read-only tools",
+      "tools": 12,
+      "read_only_annotations": 12
+    }
+  ],
+  "planned_window_days": 30,
+  "planned_check_interval_hours": 4,
+  "scheduled_samples_completed": 0,
+  "scheduled_samples_missed": 0,
+  "initial_checkpoint_excluded_from_scheduled_rate": true,
+  "limitations": [
+    "Individual endpoint check only; downstream research and provider availability not measured",
+    "No AI or provider tool execution",
+    "Scheduled history begins at first successfully completed timed check",
+    "Neither a continuous service health claim nor an independent audit",
+    "No SLA"
+  ],
+  "contact": "info@agentbrennan.com"
+}
