@@ -19,6 +19,8 @@ We study how consumer AI search answers discover, name, recommend and link to bu
 
 ## Connect the free GEO tools to your workflow
 
+**[GEO Without Boundaries](https://agentbrennan.com/geo-without-boundaries/)** — a shareable introduction to the research, its methods and discovery routes.
+
 - **[ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909)** — run evidence-led website audits inside ChatGPT.
 - **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.Akitalife%2Fagent-brennan-geo)** — discover the published read-only MCP tools. The canonical endpoint is `https://geo.agentbrennan.com/mcp/v3`.
 - **[Glama connector](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo)** — inspect available tools and input definitions.
