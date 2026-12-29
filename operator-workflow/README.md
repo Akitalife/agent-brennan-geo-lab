@@ -82,3 +82,24 @@ python verify_changes.py baseline/report.json latest/report.json comparison.json
 The comparator pairs exact site, query, later dates and exact public URL, checks actual observed HTTP and HTML values and leaves missing values unmeasured. It can distinguish a previous HTTP error from returned HTML, or verify that a prior missing heading, title or observed noindex directive no longer appears. Other changes are reported as differences, not automatically as improvements. It does not establish causal impact, rankings or citations. Six comparison tests bring the companion suite to 18. No network, credentials, automatic website edits or publication.
 
 **Live specialist verification, 28 December 2026 10:14 UTC:** a real automatic audit of the maker's public site returned measured web, AI-answer sample and HTML observation sections. It selected homepage internal-link discovery because candidate metadata was insufficient, inspected two public pages within the three-attempt ceiling, and returned four owner-review actions, each with verification instructions. The test did not perform a site edit, claim a visibility gain, or need an added paid call. The automatic recovery branch itself was exercised in deterministic 404/wrong-topic regression fixtures, together with stop-on-access-restriction and duplicate-redirect budget tests. Full backend run: 252 tests, 251 passes, one pre-existing skip. The operator companion now has 18 passing local tests.
+
+
+### Persistent, operator-owned goal monitoring (29 December 2026)
+
+The new `monitor.py` is a free local companion that independently checks an approved technical GEO goal over time. It runs with ordinary Python 3.11+ (standard library only). It does not use a language model or make any paid API calls. The operator chooses their execution environment, public domain and one to three URLs, interval, confirmation count and a hard maximum of runs. This is not a change to the free read-only hosted MCP tool.
+
+```bash
+python monitor.py plan my-monitor example.com / /geo/ --interval-hours 24 --max-runs 4 --confirmations 2
+# Inspect the plan and approve its displayed SHA-256 before any requests.
+python monitor.py approve my-monitor <plan-sha256>
+python monitor.py tick my-monitor
+python monitor.py status my-monitor
+# Set a local cron or scheduler to invoke tick regularly; early invocations do nothing.
+python monitor.py stop my-monitor
+python -m unittest -v
+```
+
+Actual goal: confirm a public HTML page has HTTP 200, a title, exactly one H1, a self-canonical and no observed noindex directive on the required number of distinct scheduled checks. These are technical observations, not proof of Google indexing, ranking, citation or quality. The monitor persists the plan, approval and hash-linked, timestamped observations. It skips already-confirmed paths and selects unresolved checks until the goal, run ceiling, access restrictions, uncertainty or operator stop. It confirms the robots policy before each due batch, refuses redirects and never bypasses denials or rate limits. No website edits, automatic publication, credentials or model/provider fees. The local runner accepts owner-authorised public websites only; it is not a hosted arbitrary-URL fetcher. It uses the operator's network configuration.
+
+**Verification:** 30 regression tests pass (18 previous workflow/comparison tests plus 12 new monitor tests). The new harness covers approval, timing, state continuity, stop, bounded requests, recovery prioritisation, robots/access restrictions, redirects, tamper detection and ambiguous dispatch. A genuine £0 live check of [the GEO Blog](https://agentbrennan.com/geo-blog/) at 02:31 UTC on 29 December returned HTTP 200 and all four HTML checks passed. The first of two confirmations was recorded; the second is not yet claimed. At most eight HTTP requests across four scheduled checks for that single path. Demonstrates bounded domain-specific autonomous monitoring with operator control, not continuous strategic goal creation, an external reliability rating, or Alien certification. 
+
