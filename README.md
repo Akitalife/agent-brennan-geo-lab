@@ -8,6 +8,8 @@
 
 ## Measure it. Reproduce it. Challenge it.
 
+- **[Same questions, different AI recommendations (29 December)](research/three-batch-20261229/README.md)**: three participant-reported 18-question batches, anonymised counts, documented retrieval failures and reproducible overlap analysis. Separate exploratory method, not independent single-question repetitions.
+
 We study how consumer AI search answers discover, name, recommend and link to businesses. We distinguish observed evidence from estimates and separate native AI answer observations, API samples, ordinary web retrieval and first-party search performance.
 
 - **[GEO Operator Workflow](operator-workflow/README.md)**: approve a scoped audit, run the existing MCP once, validate measured/unmeasured evidence, export an operator-owned JSON report, action CSV and integrity receipt; resume without duplicate requests. Existing ChatGPT app remains read-only.
