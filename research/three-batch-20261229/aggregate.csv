@@ -1,0 +1,19 @@
+question_id,comparable,candidate_A,candidate_B,candidate_C,recommendation_A,recommendation_B,recommendation_C,citation_rows_A,citation_rows_B,citation_rows_C,candidate_intersection,candidate_union,recommendation_intersection,recommendation_union,citation_intersection,citation_union,exclusion
+S03,true,8,7,7,3,3,4,8,7,7,7,8,3,4,7,8,
+S04,false,12,12,12,0,3,0,1,1,1,,,,,,,inconsistent UK-company eligibility
+S05,true,7,7,7,3,3,4,3,2,3,7,7,3,4,2,3,
+L01,true,10,1,1,3,1,1,10,1,1,1,10,1,3,1,10,
+L02,true,7,8,8,3,3,3,7,8,10,7,8,3,3,7,10,
+L03,true,2,5,5,2,3,3,2,5,5,2,5,2,4,2,5,
+L04,false,7,12,0,3,3,0,7,12,0,,,,,,,C retrieval unmeasured
+L05,true,10,1,1,4,1,1,10,1,1,1,10,1,4,1,10,
+R01,true,7,7,7,3,3,3,3,3,3,7,7,2,4,3,3,
+R02,false,3,3,0,3,3,0,3,3,0,,,,,,,C retrieval unmeasured
+R03,true,4,4,1,3,3,1,4,4,1,1,4,1,3,1,4,
+R04,true,7,7,7,3,3,3,7,7,7,7,7,2,4,7,7,
+R05,true,6,6,11,3,3,3,6,6,11,6,11,3,3,6,11,
+P01,true,6,5,6,3,3,3,6,5,6,5,6,3,3,5,6,
+P02,true,6,6,6,3,3,3,6,6,6,6,6,2,5,6,6,
+P03,true,4,4,4,3,3,3,4,4,4,4,4,3,3,4,4,
+P04,true,5,5,5,3,3,3,5,5,5,5,5,3,3,5,5,
+P05,false,11,1,3,4,1,3,11,1,3,,,,,,,C query-source attribution unresolved
