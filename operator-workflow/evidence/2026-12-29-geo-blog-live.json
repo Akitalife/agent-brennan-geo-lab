@@ -1,0 +1,52 @@
+{
+  "kind": "maker_run_live_public_html_observation",
+  "plan": {
+    "version": 1,
+    "host": "agentbrennan.com",
+    "paths": [
+      "/geo-blog/"
+    ],
+    "interval_hours": 1,
+    "max_runs": 4,
+    "confirmations": 2,
+    "goal": "public_html_ready",
+    "max_http_requests": 8,
+    "cost_gbp": 0,
+    "model": "none (deterministic HTML evidence)",
+    "execution": "operator-owned local environment",
+    "site_edits": false,
+    "publication": false,
+    "started_at": "2026-12-29T02:31:48.158694+00:00"
+  },
+  "receipt": {
+    "sequence": 1,
+    "previous": "81ab2a92555a3632e861fe1e797e7d74af123f5ffa01eae93f4c7806d4e58869",
+    "checked_at": "2026-12-29T02:31:48.673890+00:00",
+    "pages": {
+      "/geo-blog/": {
+        "url": "https://agentbrennan.com/geo-blog/",
+        "status": 200,
+        "media": "text/html; charset=UTF-8",
+        "body_sha256": "3f2b7b802af2a2b27fc294c45ec5212a6526d8aa4370ab119cea0be9f376754d",
+        "outcome": "ready",
+        "checks": {
+          "nonempty_title": true,
+          "one_h1": true,
+          "self_canonical": true,
+          "no_noindex_directive": true
+        },
+        "title": "GEO Blog | AI Search Research & Updates | Agent Brennan",
+        "h1": 1,
+        "canonicals": [
+          "https://agentbrennan.com/geo-blog/"
+        ],
+        "reason": "Observed technical checks only; not rankings or actual indexing"
+      }
+    },
+    "requests": 2,
+    "decision": "continue_until_goal_or_cap",
+    "note": "",
+    "sha256": "218cb417ca1df75c33ad8670d982f3f94b80de03b4b526138a4f1f300724ab90"
+  },
+  "limitations": "First of two separate observations. Not an independent reliability evaluation, not ranking or actual indexing evidence."
+}
