@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-12-29T15:21:21.078327+00:00",
+  "scope": "operator workflow deterministic regression suite, maker-run; no live model output consistency or SLA measured",
+  "public_file_git_blob_sha1": {
+    "workflow.py": "947d43e302e08b158325b05cacf803203aafff44",
+    "verify_changes.py": "77e29e2bdb11b144fb965e7680e1ba706788e3a6",
+    "monitor.py": "b028e041e030642a70488c166bd779c39bc30d27",
+    "test_workflow.py": "df627d91e6cf1a08e296322b25aae85b4962472c",
+    "test_verify_changes.py": "12eb6cfbce4ee4c49127a04af3c33ef6e8427008",
+    "test_monitor.py": "f5b888b3e2a854d1d7bb347f10b14a99fba36db7"
+  },
+  "runtime": "3.12.16",
+  "runs": [
+    {
+      "run": 1,
+      "tests": 30,
+      "passed": 30,
+      "failed": 0,
+      "test_status_sha256": "37db9a0645d8377df0fd2f761a662b9ee9ba8e20cf5403561f7c0da82d461fe8"
+    },
+    {
+      "run": 2,
+      "tests": 30,
+      "passed": 30,
+      "failed": 0,
+      "test_status_sha256": "37db9a0645d8377df0fd2f761a662b9ee9ba8e20cf5403561f7c0da82d461fe8"
+    },
+    {
+      "run": 3,
+      "tests": 30,
+      "passed": 30,
+      "failed": 0,
+      "test_status_sha256": "37db9a0645d8377df0fd2f761a662b9ee9ba8e20cf5403561f7c0da82d461fe8"
+    }
+  ],
+  "identical_test_status_digest": true,
+  "test_cases": [
+    "test_adaptive_selection (test_monitor.TestMonitor.test_adaptive_selection) ... ok",
+    "test_ambiguous_dispatch (test_monitor.TestMonitor.test_ambiguous_dispatch) ... ok",
+    "test_approval (test_monitor.TestMonitor.test_approval) ... ok",
+    "test_approval_required (test_workflow.WorkflowTests.test_approval_required) ... ok",
+    "test_bad_report_blocks_export (test_workflow.WorkflowTests.test_bad_report_blocks_export) ... ok",
+    "test_cap (test_monitor.TestMonitor.test_cap) ... ok",
+    "test_formula_guard (test_workflow.WorkflowTests.test_formula_guard) ... ok",
+    "test_goal_and_due (test_monitor.TestMonitor.test_goal_and_due) ... ok",
+    "test_http_error_explicitly_recovers (test_verify_changes.VerifyTests.test_http_error_explicitly_recovers) ... ok",
+    "test_live_requires_explicit_flag (test_workflow.WorkflowTests.test_live_requires_explicit_flag) ... ok",
+    "test_measured_partial_and_local_receipt (test_workflow.WorkflowTests.test_measured_partial_and_local_receipt) ... ok",
+    "test_missing_html_not_zero (test_verify_changes.VerifyTests.test_missing_html_not_zero) ... ok",
+    "test_missing_not_zero (test_workflow.WorkflowTests.test_missing_not_zero) ... ok",
+    "test_no_retry_after_uncertain_dispatch (test_workflow.WorkflowTests.test_no_retry_after_uncertain_dispatch) ... ok",
+    "test_noindex (test_monitor.TestMonitor.test_noindex) ... ok",
+    "test_offline_review_creates_receipt_with_zero_calls (test_workflow.WorkflowTests.test_offline_review_creates_receipt_with_zero_calls) ... ok",
+    "test_plan_scope (test_workflow.WorkflowTests.test_plan_scope) ... ok",
+    "test_real_fields_not_causal (test_verify_changes.VerifyTests.test_real_fields_not_causal) ... ok",
+    "test_redirect_stop (test_monitor.TestMonitor.test_redirect_stop) ... ok",
+    "test_reject_private_or_wrong_scope (test_workflow.WorkflowTests.test_reject_private_or_wrong_scope) ... ok",
+    "test_reject_query_change (test_verify_changes.VerifyTests.test_reject_query_change) ... ok",
+    "test_reject_same_time_and_external_url (test_verify_changes.VerifyTests.test_reject_same_time_and_external_url) ... ok",
+    "test_report_resume_without_repeat (test_workflow.WorkflowTests.test_report_resume_without_repeat) ... ok",
+    "test_robot_denial (test_monitor.TestMonitor.test_robot_denial) ... ok",
+    "test_scope (test_monitor.TestMonitor.test_scope) ... ok",
+    "test_scope_flag_mismatch (test_workflow.WorkflowTests.test_scope_flag_mismatch) ... ok",
+    "test_security_wall (test_monitor.TestMonitor.test_security_wall) ... ok",
+    "test_stop (test_monitor.TestMonitor.test_stop) ... ok",
+    "test_tamper (test_monitor.TestMonitor.test_tamper) ... ok",
+    "test_unmatched_not_failure (test_verify_changes.VerifyTests.test_unmatched_not_failure) ... ok"
+  ]
+}
