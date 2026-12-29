@@ -13,7 +13,7 @@
 We study how consumer AI search answers discover, name, recommend and link to businesses. We distinguish observed evidence from estimates and separate native AI answer observations, API samples, ordinary web retrieval and first-party search performance.
 
 - **[GEO Operator Workflow](operator-workflow/README.md)**: approve a scoped audit, run the existing MCP once, validate measured/unmeasured evidence, export an operator-owned JSON report, action CSV and integrity receipt; resume without duplicate requests. Existing ChatGPT app remains read-only.
-- **[GEO service status](status/README.md)**: public sampled availability and dated protocol checks, with explicit limits; ongoing 30-day programme, not a contractual SLA.
+- **[GEO service status](https://geo.agentbrennan.com/status)**: public sampled availability and dated protocol checks, with explicit limits; ongoing 30-day programme, not a contractual SLA.
 - **[Operator controls and reproducible verification](operator-workflow/VERIFICATION.md)**: dated live checks, scope and pricing disclosures, and repeated deterministic test evidence.
 - **[Open measurement kit v2 — UK cross-engine pilot](replication-kit-v2/README.md)**: 5 frozen questions × 3 native AI search surfaces × 5 manual independent runs (75 planned, 0 measured at registration); aggregate-only analysis with 17 synthetic validation tests. Separate from the 90-answer study.
 - **[Open replication kit](replication-kit/README.md)**: 30 exact questions, three blank data templates, coding rules, an offline validator and eight passing regression tests. Start with five questions; no paid tool needed.
@@ -28,6 +28,7 @@ We study how consumer AI search answers discover, name, recommend and link to bu
 
 - **[ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6afde13bc5288191a8bef249135f5909)** — run evidence-led website audits inside ChatGPT.
 - **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.Akitalife%2Fagent-brennan-geo)** — discover the published read-only MCP tools. The canonical endpoint is `https://geo.agentbrennan.com/mcp/v3`.
+- **[A2A agent card](https://geo.agentbrennan.com/.well-known/agent-card.json)** — genuine A2A v1.0 JSON-RPC supplied-only public evidence skill; [schema and example](https://geo.agentbrennan.com/a2a). No provider calls, private account access or website writes.
 - **[Glama connector](https://glama.ai/mcp/connectors/io.github.Akitalife/agent-brennan-geo)** — inspect available tools and input definitions.
 - **[Agensi skill](https://www.agensi.io/skills/agent-brennan-geo-evidence-audit)** — explore a GEO audit workflow for compatible agents.
 - **[Product Hunt](https://www.producthunt.com/products/agent-brennan-geo)** — follow updates and share honest feedback.
