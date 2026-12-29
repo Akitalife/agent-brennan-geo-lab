@@ -1,0 +1,18 @@
+run_id,role,ordinal,name,annotation
+demo-1-L01,candidate,1,Demo Service 1,Synthetic
+demo-1-L01,recommended,1,Demo Service 1,Synthetic recommendation
+demo-1-L02,candidate,1,Demo Service 2,Synthetic
+demo-1-L02,recommended,1,Demo Service 2,Synthetic recommendation
+demo-1-L03,candidate,1,Demo Service 3,Synthetic
+demo-1-L03,recommended,1,Demo Service 3,Synthetic recommendation
+demo-1-L04,candidate,1,Demo Service 4,Synthetic
+demo-1-L04,recommended,1,Demo Service 4,Synthetic recommendation
+demo-2-L01,candidate,1,Demo Service 1,Synthetic
+demo-2-L02,candidate,1,Demo Service 2,Synthetic
+demo-2-L03,candidate,1,Demo Service 3,Synthetic
+demo-2-L04,candidate,1,Demo Service 4,Synthetic
+demo-2-L05,candidate,1,Demo Service 5,Synthetic
+demo-3-L01,candidate,1,Demo Service 1,Synthetic
+demo-3-L02,candidate,1,Demo Service 2,Synthetic
+demo-3-L03,candidate,1,Demo Service 3,Synthetic
+demo-3-L04,candidate,1,Demo Service 4,Synthetic

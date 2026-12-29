@@ -1,6 +1,8 @@
 # Reproduce this study — Agent Brennan GEO open measurement kit v1
 **27 December 2026.** No subscription, account with Agent Brennan, API key or paid audit required. Independent contributions are welcome; submission is not endorsement.
 
+Try the [synthetic walkthrough](examples/synthetic/README.md) to validate 15 fictional attempts offline before collecting data.
+
 ## Start with five questions
 Use the exact questions L01–L05 in [questions.csv](questions.csv), or all 30. These are a subset of the existing frozen panel, not a new primary statistical test. For the larger 240-question design see the [preregistered panel](https://github.com/Akitalife/Akitalife/blob/main/research/uk-ai-search-index/panel-v3-preregistered-20261226/README.md). The [named ChatGPT repeat study](https://github.com/Akitalife/Akitalife/blob/main/research/uk-ai-search-index/panel-v2/chatgpt-repeat-study-20261224/README.md) has its own narrower eligibility rules. Do not add observations from other surfaces to that study.
 
