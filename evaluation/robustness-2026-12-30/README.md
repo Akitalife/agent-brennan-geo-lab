@@ -1,0 +1,14 @@
+# Agent Brennan GEO 0.6.2 — adversarial reproducibility and causal programme
+30 December 2026. No new API spend, real site intervention or real search-outcome causal effect measured. The technical guardrail weights and caps are unchanged.
+
+- [Causal preregistration](CAUSAL_PROTOCOL.md): matched-pair owner-consented randomized trial, negative controls, separate regimes, missing-evidence bounds, Holm correction, hierarchical sensitivity model, formal version bridges.
+- [Human review and provenance](HUMAN_REVIEW_PROTOCOL.md): dual independent blinded coding, third adjudication, kappa and gold review thresholds, release holds and exact claim/source spans.
+- [Threat/postmortem ledger](THREAT_AND_POSTMORTEM.md): documented code weaknesses and regressions, not claimed incidents.
+- [Synthetic HTTP artifacts](synthetic_http_fixtures.json), [parsed observation ledger](synthetic_parsed_ledger.json), [score outputs](synthetic_score_results.json): wholly fictional example.com fixtures, complete raw fixture body and headers with SHA-256, no actual customer or third-party capture.
+- Independent [reference replay](reference_replay.py) checks all 20 raw envelope/body hashes and byte-equivalent canonical JSON gate projections from the frozen parsed observations. Reproduce in Python 3.10+ with python reference_replay.py. This covers the one-URL fixture contract, not the full private production parser; the production parser replay was executed separately against the actual code and the two normalized output projections matched. Wall-clock checked_at and display chrome are excluded; no universal cross-OS bitwise guarantee claimed. The supplied raw images/answers do not exist: synthesis stays unscored.
+- [Analysis implementation](causal_analysis.py) and [tests](test_causal_analysis.py): standard library; python -m unittest test_causal_analysis.py. Synthetic tests only, no causal estimates from real observations.
+
+## Controlled technical counterfactual
+On identical fabricated HTML, inserting a genuine general noindex flag changed the measured technical readiness result from 100 to 39; reverting restored 100. Identical placeholder/no-op fixture remained 100. Training-only header remained 100, separately named search crawler noindex capped at 39. This is an exact deterministic intervention on the rubric, **not evidence that changing robots or canonicals causes more AI citations**. Actual 429/503, stale warning, soft-error template and bad response fixtures all withheld the score; a confirmed 404 bounds the result rather than pretending dependent HTML was checked.
+
+Real externally replicated causal and synthesis validation remains pending. The earlier 270-run UK observational panel is still 0/270; not a randomized trial. Do not claim a market-ranking score or change weights without actual consented evidence, calibrated uncertainty and independent review.

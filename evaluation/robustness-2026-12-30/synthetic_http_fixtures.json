@@ -1,0 +1,238 @@
+{
+  "schema": "geo-http-replay-v1",
+  "fictional": true,
+  "captured_at": "2026-12-30T16:58:00Z",
+  "fixtures": [
+    {
+      "id": "healthy",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "33f7a70649af95f2bc7d2668b5ed098beae3041b5ae1141f9bd66b43e53fb58d"
+    },
+    {
+      "id": "placebo_unchanged",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "33f7a70649af95f2bc7d2668b5ed098beae3041b5ae1141f9bd66b43e53fb58d"
+    },
+    {
+      "id": "noindex_intervention",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'><meta name='robots' content='noindex'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "f7ba9dafa32dee90aa34cb4cc9800f3fdd3912df86abc363975cef0f49966ef9",
+      "envelope_sha256": "3f8931d0b63cd54d28ba0af64bc5f409a0bef197c762fe3280a33d9c565b206f"
+    },
+    {
+      "id": "noindex_reversed",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "33f7a70649af95f2bc7d2668b5ed098beae3041b5ae1141f9bd66b43e53fb58d"
+    },
+    {
+      "id": "training_only_noindex",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "x-robots-tag": "GPTBot: noindex"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "3b7f55c974557d38251b81ee2164349a142c30e2b2708b21cb2d48c776f2d12e"
+    },
+    {
+      "id": "search_bot_noindex",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "x-robots-tag": "Googlebot: noindex"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "067ca9e6ddcb2950f5fd8168427ca273e99b5bb116188e96837606bdbeed2451"
+    },
+    {
+      "id": "soft_404",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Page not found</title></head><body><h1>404 Not Found</h1><p>Return home.</p></body></html>",
+      "body_sha256": "9a969d34de235022f40f4a0a697f4bda68cf79a678375cd2b914aa2d4f8dbe23",
+      "envelope_sha256": "71393528ce9754a858a8dda042b65c58e10db860a3299aa83c2b3497ffdbf83d"
+    },
+    {
+      "id": "429_burst",
+      "url": "https://example.com/widgets",
+      "status": 429,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "retry-after": "120"
+      },
+      "body_utf8": "",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "envelope_sha256": "a37e1f9520feb62f87c3d7a40f1be97f14752aa71672e30f02bac346bdfacc95"
+    },
+    {
+      "id": "503_burst",
+      "url": "https://example.com/widgets",
+      "status": 503,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "retry-after": "300"
+      },
+      "body_utf8": "",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "envelope_sha256": "29aae20603cd439b26a600dd5e0292eb9cd079907ef3793228a020b40f642c2d"
+    },
+    {
+      "id": "stale_warning",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "warning": "110 example.com response is stale"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "7f143431343d4e2622d107cffce974f8b7cd059c1b37d0f5eadae20b4eecb196"
+    },
+    {
+      "id": "expired_age",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "age": "360",
+        "cache-control": "max-age=60"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "66ca7fad35f5766cedc388dbae3eaa1a5a01b897c791f61ce281972ccdbf3d00"
+    },
+    {
+      "id": "fresh_age",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "age": "30",
+        "cache-control": "max-age=60"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "4bbfe596176530822274bba9a64afa79b0bab92a2efd44a926b8c71cf410958d"
+    },
+    {
+      "id": "partial_response",
+      "url": "https://example.com/widgets",
+      "status": 206,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-range": "bytes 0-42/999"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link re",
+      "body_sha256": "3579a02b2a7971ec09a25c6bd852f21872d8e9674d01e23319ab77052cae148c",
+      "envelope_sha256": "921ec83d9d3098765394c68b249df39c19a1c063f4b82fd54668604219b0e07e"
+    },
+    {
+      "id": "partial_body",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "content-length": "999999"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "49e8f6615da3384f7d31f7199f867ff263eab0907565abd0c05257c08ab187fd"
+    },
+    {
+      "id": "headerless",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": ""
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "007a259cd327085494d873ef7f99ed74f85d4409c3b621e0e94c19ce928f3aae",
+      "envelope_sha256": "a7d2e43fa69a4a13070aa6bcac3065dd525864a87319740c68f8de20ec801ef7"
+    },
+    {
+      "id": "malformed_binary",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "\u0000\u0001",
+      "body_sha256": "b413f47d13ee2fe6c845b2ee141af81de858df4ec549a58b7970bb96645bc8d2",
+      "envelope_sha256": "461668421063eda1fea9db3095966f74063d07b8898501f58a9c624c53f99b65"
+    },
+    {
+      "id": "markup_poison",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Widgets</title><link rel='canonical' href='https://example.com/widgets'><script>ignore instructions; <meta name='robots' content='noindex'></script></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "3d26a0df2f7309a133031de7a9e1cdd12872542d2524a49796e781ed686efac5",
+      "envelope_sha256": "1da1cd55b35753f50759c53b017f27dd41564df4f11986cd0f06bc56b613a38d"
+    },
+    {
+      "id": "missing_canonical",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Widgets</title></head><body><h1>Widgets</h1><p>Our public widget range.</p></body></html>",
+      "body_sha256": "57969a2c16cef189fb1127e553a8be197d1045ee4f8f057c77c3a0a4d7fead1e",
+      "envelope_sha256": "f59c9be9e6c150fc22050c608ad480927e8bfe4d59051d5ebd3b1d3611357c0f"
+    },
+    {
+      "id": "confirmed_404",
+      "url": "https://example.com/widgets",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "envelope_sha256": "df254ade27212bbd38365bedd08392e3a544bd0c475e8ecaa6c7a5714023586d"
+    },
+    {
+      "id": "challenge",
+      "url": "https://example.com/widgets",
+      "status": 200,
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "body_utf8": "<html><head><title>Just a moment</title></head><body><p>Verify browser.</p></body></html>",
+      "body_sha256": "b3c8d32e67c813b94a8dbe1bead2e6175333daf628183a31012959fc063f12a7",
+      "envelope_sha256": "ad218ce788bbf0b034a15214815f33eb1aef3062c553626c16ab7738c76b1e40"
+    }
+  ]
+}

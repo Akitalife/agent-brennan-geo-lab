@@ -1,0 +1,251 @@
+{
+  "schema": "geo-parsed-replay-v1",
+  "fictional": true,
+  "rows": [
+    {
+      "id": "healthy",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "placebo_unchanged",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "noindex_intervention",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": true,
+        "noindex_scopes": [
+          "robots"
+        ],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "noindex_reversed",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "training_only_noindex",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "search_bot_noindex",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": true,
+        "noindex_scopes": [
+          "googlebot"
+        ],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "soft_404",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "unavailable",
+        "http_status": 200,
+        "reason": "Suspected soft-404/error template; HTTP 200 is not reliable page evidence",
+        "evidence_integrity": "QUARANTINED"
+      }
+    },
+    {
+      "id": "429_burst",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "http_response",
+        "http_status": 429,
+        "reason": "HTTP response observed; page HTML not inspected",
+        "retry_after": "120"
+      }
+    },
+    {
+      "id": "503_burst",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "http_response",
+        "http_status": 503,
+        "reason": "HTTP response observed; page HTML not inspected",
+        "retry_after": "300"
+      }
+    },
+    {
+      "id": "stale_warning",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "unavailable",
+        "http_status": 200,
+        "reason": "Explicit stale-cache warning; HTML not inspected",
+        "evidence_integrity": "QUARANTINED"
+      }
+    },
+    {
+      "id": "expired_age",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "unavailable",
+        "http_status": 200,
+        "reason": "Returned cache age exceeds declared freshness; HTML not inspected",
+        "evidence_integrity": "QUARANTINED"
+      }
+    },
+    {
+      "id": "fresh_age",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "partial_response",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "http_response",
+        "http_status": 206,
+        "reason": "HTTP response observed; page HTML not inspected"
+      }
+    },
+    {
+      "id": "partial_body",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "unavailable",
+        "http_status": 200,
+        "reason": "Response length mismatch; HTML not inspected",
+        "evidence_integrity": "QUARANTINED"
+      }
+    },
+    {
+      "id": "headerless",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "http_response",
+        "http_status": 200,
+        "reason": "Non-HTML response; page markup not inspected"
+      }
+    },
+    {
+      "id": "malformed_binary",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "unavailable",
+        "http_status": 200,
+        "reason": "Empty or invalid HTML bytes; HTML not inspected",
+        "evidence_integrity": "QUARANTINED"
+      }
+    },
+    {
+      "id": "markup_poison",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "https://example.com/widgets",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 1
+        }
+      }
+    },
+    {
+      "id": "missing_canonical",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "observed",
+        "http_status": 200,
+        "noindex_observed": false,
+        "noindex_scopes": [],
+        "canonical": "",
+        "body_word_count": 5,
+        "markup_signals": {
+          "canonical_elements": 0
+        }
+      }
+    },
+    {
+      "id": "confirmed_404",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "http_response",
+        "http_status": 404,
+        "reason": "HTTP response observed; page HTML not inspected"
+      }
+    },
+    {
+      "id": "challenge",
+      "page": {
+        "url": "https://example.com/widgets",
+        "status": "unavailable",
+        "http_status": 200,
+        "reason": "Security interstitial; page HTML not inspected"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "geo-replay-manifest-v1",
+  "evaluationVersion": "0.6.2-beta",
+  "scope": "Synthetic fixtures only. Repeated execution in this runtime reproduced the normalized ledger and score bytes. Cross-OS equivalence remains untested.",
+  "python": "3.12.16",
+  "node": "v24.24.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "seeds": {
+    "multi_cluster_fuzz": "0x7ea6b621",
+    "causal_reference": 62020261230
+  },
+  "production_file_sha256": {
+    "geo-platform.js": "841fc92529b6bde4a1f862537356ccdfd889b0bd6d1c4de18e3b61876ddbe54c",
+    "geo_page_inspection.py": "cc83d064c9511712afad43af09ce133c5a369540cf1f8a2c18b365a5a55f14f2",
+    "test_geo_platform_ui.js": "3574886b16307fa8139d497bf0b671d3aa2de874a8d2db60e3aee8d776323bd1",
+    "test_geo_page_inspection.py": "8addcc5c5a580c1be5272e533eb4118e599f51b1adfcea57024e8884bb913c3c"
+  },
+  "fixture_sha256": {
+    "synthetic_http_fixtures.json": "41c27d7f2ae351df21f713169a9ba9970406dc8f19025c9c2a680216977ba96b",
+    "synthetic_parsed_ledger.json": "cdc816029d9acc10f9849bf49535fc6d429841e14320bda62aed7b229c93235c",
+    "synthetic_score_results.json": "d09465645b3d2547fd780f8de62de1ae2e3c51602b00fd7ff09903df6b3278ef",
+    "reference_replay.py": "bd82fd36da1520b0c2b935fbf21b4be2fd42840018009ae9a9c50fc496594fbe"
+  }
+}
