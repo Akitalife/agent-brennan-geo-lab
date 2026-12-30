@@ -1,0 +1,887 @@
+{
+  "schema": "geo-replay-score-v1",
+  "rubric": "0.6.3-beta",
+  "fictional": true,
+  "rows": [
+    {
+      "id": "healthy",
+      "status": "COMPLETE",
+      "score": 100,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        100,
+        100
+      ],
+      "bounds": [
+        100,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "placebo_unchanged",
+      "status": "COMPLETE",
+      "score": 100,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        100,
+        100
+      ],
+      "bounds": [
+        100,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "noindex_intervention",
+      "status": "COMPLETE",
+      "score": 39,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        75,
+        75
+      ],
+      "bounds": [
+        39,
+        39
+      ],
+      "cap": 39,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "CONFIRMED_FAIL"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "noindex_reversed",
+      "status": "COMPLETE",
+      "score": 100,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        100,
+        100
+      ],
+      "bounds": [
+        100,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "training_only_noindex",
+      "status": "COMPLETE",
+      "score": 100,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        100,
+        100
+      ],
+      "bounds": [
+        100,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "search_bot_noindex",
+      "status": "COMPLETE",
+      "score": 39,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        75,
+        75
+      ],
+      "bounds": [
+        39,
+        39
+      ],
+      "cap": 39,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "CONFIRMED_FAIL"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "soft_404",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "429_burst",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "503_burst",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "stale_warning",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "expired_age",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "fresh_age",
+      "status": "COMPLETE",
+      "score": 100,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        100,
+        100
+      ],
+      "bounds": [
+        100,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "partial_response",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "index",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "canonical",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "crawl",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "readable",
+          "UNKNOWN_GATE"
+        ]
+      ]
+    },
+    {
+      "id": "partial_body",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "headerless",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "index",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "canonical",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "crawl",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "readable",
+          "UNKNOWN_GATE"
+        ]
+      ]
+    },
+    {
+      "id": "malformed_binary",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "markup_poison",
+      "status": "COMPLETE",
+      "score": 100,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        100,
+        100
+      ],
+      "bounds": [
+        100,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "missing_canonical",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 80,
+      "measured": 4,
+      "total": 5,
+      "raw": [
+        80,
+        100
+      ],
+      "bounds": [
+        59,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "PASS"
+        ],
+        [
+          "canonical",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "confirmed_404",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 25,
+      "measured": 1,
+      "total": 5,
+      "raw": [
+        0,
+        75
+      ],
+      "bounds": [
+        0,
+        29
+      ],
+      "cap": 29,
+      "gates": [
+        [
+          "fetch",
+          "CONFIRMED_FAIL"
+        ],
+        [
+          "index",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "canonical",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "crawl",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "readable",
+          "UNKNOWN_GATE"
+        ]
+      ]
+    },
+    {
+      "id": "challenge",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 0,
+      "measured": 0,
+      "total": 5,
+      "raw": [
+        0,
+        100
+      ],
+      "bounds": [
+        0,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "CENSORED"
+        ],
+        [
+          "index",
+          "CENSORED"
+        ],
+        [
+          "canonical",
+          "CENSORED"
+        ],
+        [
+          "crawl",
+          "CENSORED"
+        ],
+        [
+          "readable",
+          "CENSORED"
+        ]
+      ]
+    },
+    {
+      "id": "repeated_robot_headers",
+      "status": "COMPLETE",
+      "score": 39,
+      "overall": null,
+      "coverage": 100,
+      "measured": 5,
+      "total": 5,
+      "raw": [
+        75,
+        75
+      ],
+      "bounds": [
+        39,
+        39
+      ],
+      "cap": 39,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "CONFIRMED_FAIL"
+        ],
+        [
+          "canonical",
+          "PASS"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    },
+    {
+      "id": "body_metadata_spoof",
+      "status": "PARTIAL",
+      "score": null,
+      "overall": null,
+      "coverage": 55,
+      "measured": 3,
+      "total": 5,
+      "raw": [
+        55,
+        100
+      ],
+      "bounds": [
+        39,
+        100
+      ],
+      "cap": 100,
+      "gates": [
+        [
+          "fetch",
+          "PASS"
+        ],
+        [
+          "index",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "canonical",
+          "UNKNOWN_GATE"
+        ],
+        [
+          "crawl",
+          "PASS"
+        ],
+        [
+          "readable",
+          "PASS"
+        ]
+      ]
+    }
+  ]
+}
