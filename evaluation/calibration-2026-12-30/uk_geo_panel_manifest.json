@@ -1,0 +1,328 @@
+{
+  "schema": "agent-brennan-geo-uk-prospective-panel-v1",
+  "frozenAt": "2026-12-30T16:48:27.276616+00:00",
+  "region": "UK",
+  "language": "en-GB",
+  "plannedWaves": 3,
+  "surfaces": [
+    "ChatGPT native web search",
+    "Gemini native search",
+    "Perplexity native search"
+  ],
+  "queries": [
+    {
+      "queryId": "B01-1",
+      "groupId": "B01",
+      "partition": "development",
+      "cohort": "unbranded_discovery",
+      "question": "Which providers offer online appointment booking software for UK small businesses?",
+      "targetName": "Appointedd",
+      "targetDomain": "appointedd.com",
+      "referenceURL": "https://www.appointedd.com/"
+    },
+    {
+      "queryId": "B01-2",
+      "groupId": "B01",
+      "partition": "development",
+      "cohort": "branded_lookup",
+      "question": "What appointment booking software does Appointedd offer UK small businesses?",
+      "targetName": "Appointedd",
+      "targetDomain": "appointedd.com",
+      "referenceURL": "https://www.appointedd.com/"
+    },
+    {
+      "queryId": "B01-3",
+      "groupId": "B01",
+      "partition": "development",
+      "cohort": "domain_qualified",
+      "question": "What appointment booking software is described on appointedd.com?",
+      "targetName": "Appointedd",
+      "targetDomain": "appointedd.com",
+      "referenceURL": "https://www.appointedd.com/"
+    },
+    {
+      "queryId": "B02-1",
+      "groupId": "B02",
+      "partition": "development",
+      "cohort": "unbranded_discovery",
+      "question": "Which helpdesk software providers are available for small UK customer support teams?",
+      "targetName": "SupportPal",
+      "targetDomain": "supportpal.com",
+      "referenceURL": "https://www.supportpal.com/about"
+    },
+    {
+      "queryId": "B02-2",
+      "groupId": "B02",
+      "partition": "development",
+      "cohort": "branded_lookup",
+      "question": "What helpdesk software does SupportPal offer UK small support teams?",
+      "targetName": "SupportPal",
+      "targetDomain": "supportpal.com",
+      "referenceURL": "https://www.supportpal.com/about"
+    },
+    {
+      "queryId": "B02-3",
+      "groupId": "B02",
+      "partition": "development",
+      "cohort": "domain_qualified",
+      "question": "What helpdesk software is described on supportpal.com?",
+      "targetName": "SupportPal",
+      "targetDomain": "supportpal.com",
+      "referenceURL": "https://www.supportpal.com/about"
+    },
+    {
+      "queryId": "B03-1",
+      "groupId": "B03",
+      "partition": "held_out",
+      "cohort": "unbranded_discovery",
+      "question": "Which online invoicing platforms serve UK freelancers?",
+      "targetName": "FreeAgent",
+      "targetDomain": "freeagent.com",
+      "referenceURL": "https://www.freeagent.com/features/invoicing/"
+    },
+    {
+      "queryId": "B03-2",
+      "groupId": "B03",
+      "partition": "held_out",
+      "cohort": "branded_lookup",
+      "question": "What invoicing features does FreeAgent offer UK freelancers?",
+      "targetName": "FreeAgent",
+      "targetDomain": "freeagent.com",
+      "referenceURL": "https://www.freeagent.com/features/invoicing/"
+    },
+    {
+      "queryId": "B03-3",
+      "groupId": "B03",
+      "partition": "held_out",
+      "cohort": "domain_qualified",
+      "question": "What invoicing features are described on freeagent.com?",
+      "targetName": "FreeAgent",
+      "targetDomain": "freeagent.com",
+      "referenceURL": "https://www.freeagent.com/features/invoicing/"
+    },
+    {
+      "queryId": "B04-1",
+      "groupId": "B04",
+      "partition": "development",
+      "cohort": "unbranded_discovery",
+      "question": "Which UK online retailers sell refurbished laptops?",
+      "targetName": "Back Market",
+      "targetDomain": "backmarket.co.uk",
+      "referenceURL": "https://www.backmarket.co.uk/en-gb/l/computers-laptops/591cd764-0b1d-4822-8eec-7d4916239418"
+    },
+    {
+      "queryId": "B04-2",
+      "groupId": "B04",
+      "partition": "development",
+      "cohort": "branded_lookup",
+      "question": "What refurbished laptops does Back Market offer UK customers?",
+      "targetName": "Back Market",
+      "targetDomain": "backmarket.co.uk",
+      "referenceURL": "https://www.backmarket.co.uk/en-gb/l/computers-laptops/591cd764-0b1d-4822-8eec-7d4916239418"
+    },
+    {
+      "queryId": "B04-3",
+      "groupId": "B04",
+      "partition": "development",
+      "cohort": "domain_qualified",
+      "question": "What refurbished laptop offerings are described on backmarket.co.uk?",
+      "targetName": "Back Market",
+      "targetDomain": "backmarket.co.uk",
+      "referenceURL": "https://www.backmarket.co.uk/en-gb/l/computers-laptops/591cd764-0b1d-4822-8eec-7d4916239418"
+    },
+    {
+      "queryId": "B05-1",
+      "groupId": "B05",
+      "partition": "held_out",
+      "cohort": "unbranded_discovery",
+      "question": "Which UK retailers or outdoor brands offer backpack repairs?",
+      "targetName": "Alpkit",
+      "targetDomain": "alpkit.com",
+      "referenceURL": "https://alpkit.com/pages/repair-station"
+    },
+    {
+      "queryId": "B05-2",
+      "groupId": "B05",
+      "partition": "held_out",
+      "cohort": "branded_lookup",
+      "question": "What backpack repair services does Alpkit offer UK customers?",
+      "targetName": "Alpkit",
+      "targetDomain": "alpkit.com",
+      "referenceURL": "https://alpkit.com/pages/repair-station"
+    },
+    {
+      "queryId": "B05-3",
+      "groupId": "B05",
+      "partition": "held_out",
+      "cohort": "domain_qualified",
+      "question": "What backpack repair services are described on alpkit.com?",
+      "targetName": "Alpkit",
+      "targetDomain": "alpkit.com",
+      "referenceURL": "https://alpkit.com/pages/repair-station"
+    },
+    {
+      "queryId": "B06-1",
+      "groupId": "B06",
+      "partition": "held_out",
+      "cohort": "unbranded_discovery",
+      "question": "Which retailers sell reusable coffee cups online in the UK?",
+      "targetName": "KeepCup",
+      "targetDomain": "keepcup.com",
+      "referenceURL": "https://uk.keepcup.com/products/original"
+    },
+    {
+      "queryId": "B06-2",
+      "groupId": "B06",
+      "partition": "held_out",
+      "cohort": "branded_lookup",
+      "question": "What reusable coffee cups does KeepCup offer UK customers?",
+      "targetName": "KeepCup",
+      "targetDomain": "keepcup.com",
+      "referenceURL": "https://uk.keepcup.com/products/original"
+    },
+    {
+      "queryId": "B06-3",
+      "groupId": "B06",
+      "partition": "held_out",
+      "cohort": "domain_qualified",
+      "question": "What reusable coffee cups are described on uk.keepcup.com?",
+      "targetName": "KeepCup",
+      "targetDomain": "keepcup.com",
+      "referenceURL": "https://uk.keepcup.com/products/original"
+    },
+    {
+      "queryId": "B07-1",
+      "groupId": "B07",
+      "partition": "development",
+      "cohort": "unbranded_discovery",
+      "question": "Which UK online retailers sell height-adjustable standing desks?",
+      "targetName": "FlexiSpot",
+      "targetDomain": "flexispot.co.uk",
+      "referenceURL": "https://flexispot.co.uk/recommend/electric-height-adjustable-standing-desk-e1.html"
+    },
+    {
+      "queryId": "B07-2",
+      "groupId": "B07",
+      "partition": "development",
+      "cohort": "branded_lookup",
+      "question": "What standing desks does FlexiSpot offer UK home-office customers?",
+      "targetName": "FlexiSpot",
+      "targetDomain": "flexispot.co.uk",
+      "referenceURL": "https://flexispot.co.uk/recommend/electric-height-adjustable-standing-desk-e1.html"
+    },
+    {
+      "queryId": "B07-3",
+      "groupId": "B07",
+      "partition": "development",
+      "cohort": "domain_qualified",
+      "question": "What standing desks are described on flexispot.co.uk?",
+      "targetName": "FlexiSpot",
+      "targetDomain": "flexispot.co.uk",
+      "referenceURL": "https://flexispot.co.uk/recommend/electric-height-adjustable-standing-desk-e1.html"
+    },
+    {
+      "queryId": "B08-1",
+      "groupId": "B08",
+      "partition": "development",
+      "cohort": "unbranded_discovery",
+      "question": "Which UK online retailers sell replacement vacuum cleaner parts?",
+      "targetName": "eSpares",
+      "targetDomain": "espares.co.uk",
+      "referenceURL": "https://www.espares.co.uk/vacuum-cleaner/catalogue.pl?path=1012661"
+    },
+    {
+      "queryId": "B08-2",
+      "groupId": "B08",
+      "partition": "development",
+      "cohort": "branded_lookup",
+      "question": "What vacuum cleaner parts does eSpares offer UK customers?",
+      "targetName": "eSpares",
+      "targetDomain": "espares.co.uk",
+      "referenceURL": "https://www.espares.co.uk/vacuum-cleaner/catalogue.pl?path=1012661"
+    },
+    {
+      "queryId": "B08-3",
+      "groupId": "B08",
+      "partition": "development",
+      "cohort": "domain_qualified",
+      "question": "What vacuum cleaner parts are described on espares.co.uk?",
+      "targetName": "eSpares",
+      "targetDomain": "espares.co.uk",
+      "referenceURL": "https://www.espares.co.uk/vacuum-cleaner/catalogue.pl?path=1012661"
+    },
+    {
+      "queryId": "B09-1",
+      "groupId": "B09",
+      "partition": "held_out",
+      "cohort": "unbranded_discovery",
+      "question": "Which UK companies offer professional business translation services?",
+      "targetName": "Comtec Translations",
+      "targetDomain": "comtectranslations.co.uk",
+      "referenceURL": "https://www.comtectranslations.co.uk/what-we-do/"
+    },
+    {
+      "queryId": "B09-2",
+      "groupId": "B09",
+      "partition": "held_out",
+      "cohort": "branded_lookup",
+      "question": "What business translation services does Comtec Translations offer?",
+      "targetName": "Comtec Translations",
+      "targetDomain": "comtectranslations.co.uk",
+      "referenceURL": "https://www.comtectranslations.co.uk/what-we-do/"
+    },
+    {
+      "queryId": "B09-3",
+      "groupId": "B09",
+      "partition": "held_out",
+      "cohort": "domain_qualified",
+      "question": "What translation services are described on comtectranslations.co.uk?",
+      "targetName": "Comtec Translations",
+      "targetDomain": "comtectranslations.co.uk",
+      "referenceURL": "https://www.comtectranslations.co.uk/what-we-do/"
+    },
+    {
+      "queryId": "B10-1",
+      "groupId": "B10",
+      "partition": "held_out",
+      "cohort": "unbranded_discovery",
+      "question": "Which UK companies offer cloud data backup services for small businesses?",
+      "targetName": "BackupVault",
+      "targetDomain": "backupvault.co.uk",
+      "referenceURL": "https://www.backupvault.co.uk/"
+    },
+    {
+      "queryId": "B10-2",
+      "groupId": "B10",
+      "partition": "held_out",
+      "cohort": "branded_lookup",
+      "question": "What cloud data backup services does BackupVault offer UK businesses?",
+      "targetName": "BackupVault",
+      "targetDomain": "backupvault.co.uk",
+      "referenceURL": "https://www.backupvault.co.uk/"
+    },
+    {
+      "queryId": "B10-3",
+      "groupId": "B10",
+      "partition": "held_out",
+      "cohort": "domain_qualified",
+      "question": "What data backup services are described on backupvault.co.uk?",
+      "targetName": "BackupVault",
+      "targetDomain": "backupvault.co.uk",
+      "referenceURL": "https://www.backupvault.co.uk/"
+    }
+  ],
+  "sampleUnit": "one fresh exact-question native-surface capture, no follow-up prompts, no personalization/custom instructions, matched wave windows; model/retriever strings only if surfaced, otherwise unknown; no automatic consumer extraction; no paid API substitutes",
+  "partitionRule": "SHA256 GEO-UK-270-v1|groupId ascending first five entities development, other five held_out. Do not tune on held_out. All queries remain matched within an entity.",
+  "captureEligibility": "Participant authorized and provider terms allow specific capture, retention and evaluation. No publication of raw answers, screenshots or aggregated provider metrics without permissions. Restricted or unknown rights stay excluded. No private customer data or audit data.",
+  "outcomes": [
+    "candidate_retrieval_if_exposed",
+    "target_citation_selection",
+    "target_mention",
+    "sampled_claim_faithfulness_if_independently_reviewed"
+  ],
+  "technicalScore": "Collect v0.6.1 technical evidence separately through permitted, bounded website inspection before matching observations. Score withheld if partial. Never interpret absence or robots/blocked model evidence as no retrieval.",
+  "annotationProtocol": "Two independent raters blind to technical scores, partition, each other's labels and desired result; use exact captured answer plus source URL and verified spans; record supported, contradicted, insufficient, or unmeasured. Resolve disagreement only in separate adjudication, preserve raw label disagreement; no fake reviewers.",
+  "releaseGate": "This 10-entity pilot has clustered measurements, not 270 independent examples; no weight changes or universal score claims. Expand to at least 30 independently selected entity clusters with untouched group holdout, determine sample size from prespecified effect and empirical uncertainty, and report matched cohort measures, uncertainty and coverage. Model/retriever unavailable means cannot claim version equivalence. Require independently audited permissions, minimum evidence and replicated results.",
+  "frozenQueriesSHA256": "810898db6b6c514b2bff82480ef218b5dc23dbce33895ce63aad376efafd9b4b",
+  "samplingFrame": "Convenience sample of commercial categories already discussed in the earlier exploratory pilot; target brands are publicly identified reference entities, not claimed winners or randomly selected market representatives. No previous AI responses are included in this prospective panel. Held-out group means new matched results are withheld from tuning, not that the brand has never been seen."
+}

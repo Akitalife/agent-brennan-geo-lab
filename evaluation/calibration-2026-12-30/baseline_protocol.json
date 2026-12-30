@@ -1,0 +1,24 @@
+{
+  "study": "Agent Brennan GEO independent entailment component benchmark",
+  "frozen_utc": "2026-12-30T16:46:51.503415+00:00",
+  "dataset": "stanfordnlp/snli",
+  "revision": "cdb5c3d5eed6ead6e5a341c8e56e669bb666725b",
+  "licence": "CC BY-SA 4.0",
+  "validation": "plain_text/validation-00000-of-00001.parquet",
+  "held_out": "plain_text/test-00000-of-00001.parquet",
+  "exclusions": "No-consensus label -1 only; report counts. Do not remove difficult examples.",
+  "positive_class": "entailment",
+  "baseline": "Unique lowercased alphanumeric hypothesis tokens after removal of fixed stop words, intersection divided by hypothesis token count; threshold 0.50, 0.75, 1.00. Treat as proxy for lexical match, not the exact retired GEO rubric.",
+  "candidate": "Exact normalized premise/hypothesis token sequence equality; abstain otherwise. No model or claim of factual verification.",
+  "acceptance": "On validation, precision Wilson lower 95% >= 0.95 and >=100 supported predictions required even to consider a triage candidate. Select highest recall qualifying threshold; if none, report no eligible candidate. Held-out report all predeclared thresholds descriptively; no tuning or production deployment.",
+  "metrics": [
+    "precision",
+    "recall",
+    "false positive count by contradiction and neutral",
+    "Wilson interval",
+    "coverage",
+    "n",
+    "confusion matrix"
+  ],
+  "scope": "Sentence-pair entailment component only; human gold labels from SNLI. Not real GEO ranking, live AI citation verification, source authenticity, or calibrated weights. Do not train on or publish private audit data. Publish aggregate counts, methodology and hashes, not individual text."
+}

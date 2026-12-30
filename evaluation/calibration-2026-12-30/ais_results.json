@@ -1,0 +1,54 @@
+{
+  "schema": "geo-ais-external-attribution-reference-v1",
+  "dataset": "Google Research AIS",
+  "revision": "d3c826d0ab3323fb6f0e17e4414abde98f91bb06",
+  "license": "CC BY 4.0",
+  "method": "Separate tasks, exclude flagged and uninterpretable outputs from conditional attribution denominator; count human majority annotations as released. No individual outputs or source text. Not our GEO engine and not a representative current search sample.",
+  "tasks": {
+    "ann_qrecc.csv": {
+      "sha256": "20dfe5f0d14384845f6a1044af1f857ad46996fcc0e96580b07c90ee0b8ab5bc",
+      "rows": 1390,
+      "flag_counts": {
+        "0": 1387,
+        "1": 3
+      },
+      "unflagged": 1387,
+      "uninterpretable": 382,
+      "attribution_denominator": 1005,
+      "attributed": 709,
+      "not_attributed": 296,
+      "attribution_fraction": 0.705473,
+      "majority_agreement_counts": {
+        "5": 753,
+        "4": 135,
+        "3": 109,
+        "2": 8
+      },
+      "kappa": null,
+      "kappa_reason": "Individual ratings unavailable in this release; majority counts do not establish Cohen's kappa."
+    },
+    "ann_wow.csv": {
+      "sha256": "56177e2ae4e5c95510caaca50a8eabd6dcba1370e525b6d631a3d048468704cc",
+      "rows": 997,
+      "flag_counts": {
+        "0": 941,
+        "1": 56
+      },
+      "unflagged": 941,
+      "uninterpretable": 34,
+      "attribution_denominator": 907,
+      "attributed": 416,
+      "not_attributed": 491,
+      "attribution_fraction": 0.458655,
+      "majority_agreement_counts": {
+        "5": 592,
+        "3": 108,
+        "4": 155,
+        "2": 47,
+        "0": 5
+      },
+      "kappa": null,
+      "kappa_reason": "Individual ratings unavailable in this release; majority counts do not establish Cohen's kappa."
+    }
+  }
+}

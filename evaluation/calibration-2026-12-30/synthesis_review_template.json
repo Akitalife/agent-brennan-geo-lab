@@ -1,0 +1,26 @@
+{
+  "publicEligible": false,
+  "queryId": "",
+  "runId": "",
+  "surface": "",
+  "capturedAt": "",
+  "answer": "",
+  "answerSHA256": "",
+  "sampleProtocol": "",
+  "sampleClaimIds": [],
+  "claims": [
+    {
+      "id": "",
+      "claim": "",
+      "start": null,
+      "end": null,
+      "passages": [
+        {"id":"","url":"","text":"","quote":"","start":null,"end":null,"snapshotSHA256":"","capturedAt":"","publicEligible":false}
+      ],
+      "ratings": [
+        {"reviewer":"","independent":false,"verdict":"","passageIds":[]},
+        {"reviewer":"","independent":false,"verdict":"","passageIds":[]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schema": "geo-technical-baseline-attempt-v1",
+  "rubric": "0.6.1-beta",
+  "scope": "One bounded local public inspection per entity; all local transport attempts unavailable. These are not findings about the ten websites, site rankings, or robots policies. No scores published and no retry around unavailable access.",
+  "rows": [
+    {
+      "groupId": "B01",
+      "domain": "appointedd.com",
+      "checked_at": "2026-12-30T16:48:48.470480+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B02",
+      "domain": "supportpal.com",
+      "checked_at": "2026-12-30T16:48:48.470579+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B03",
+      "domain": "freeagent.com",
+      "checked_at": "2026-12-30T16:48:48.484921+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B04",
+      "domain": "backmarket.co.uk",
+      "checked_at": "2026-12-30T16:48:48.484991+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B05",
+      "domain": "alpkit.com",
+      "checked_at": "2026-12-30T16:48:48.488719+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B06",
+      "domain": "uk.keepcup.com",
+      "checked_at": "2026-12-30T16:48:48.488978+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B07",
+      "domain": "flexispot.co.uk",
+      "checked_at": "2026-12-30T16:48:48.491518+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B08",
+      "domain": "espares.co.uk",
+      "checked_at": "2026-12-30T16:48:48.495038+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B09",
+      "domain": "comtectranslations.co.uk",
+      "checked_at": "2026-12-30T16:48:48.501654+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    },
+    {
+      "groupId": "B10",
+      "domain": "backupvault.co.uk",
+      "checked_at": "2026-12-30T16:48:48.502271+00:00",
+      "status": "PARTIAL",
+      "observed": 0,
+      "total": 5,
+      "coverage": 0,
+      "technicalScore": null,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "overall": "INCOMPLETE",
+      "gateStates": [
+        {
+          "gate": "fetch",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "index",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "canonical",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "crawl",
+          "status": "CENSORED"
+        },
+        {
+          "gate": "readable",
+          "status": "CENSORED"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schema": "geo-external-entailment-benchmark-v1",
+  "protocol_sha256": "028906d959da6347ea028dc4464ebb92f12df044acb739c0e0cf680612cabfaa",
+  "validation": {
+    "sha256": "00f5ed8deaed007fef3022f0215b287efbab815b1bb31ac3f3ff4f4129d41ffe",
+    "rows_total": 10000,
+    "excluded_no_consensus": 158,
+    "n": 9842,
+    "gold_counts": {
+      "neutral": 3235,
+      "entailment": 3329,
+      "contradiction": 3278
+    },
+    "models": {
+      "overlap_0.50": {
+        "selected": 4515,
+        "tp": 2292,
+        "fp": 2223,
+        "fn": 1037,
+        "tn": 4290,
+        "false_positive_neutral": 1237,
+        "false_positive_contradiction": 986,
+        "precision": 0.507641,
+        "precision_wilson_95": [
+          0.493058,
+          0.522211
+        ],
+        "recall": 0.688495,
+        "coverage": 0.458748,
+        "precision_gate_met": false
+      },
+      "overlap_0.75": {
+        "selected": 1495,
+        "tp": 1095,
+        "fp": 400,
+        "fn": 2234,
+        "tn": 6113,
+        "false_positive_neutral": 212,
+        "false_positive_contradiction": 188,
+        "precision": 0.732441,
+        "precision_wilson_95": [
+          0.709427,
+          0.754265
+        ],
+        "recall": 0.328928,
+        "coverage": 0.1519,
+        "precision_gate_met": false
+      },
+      "overlap_1.00": {
+        "selected": 644,
+        "tp": 629,
+        "fp": 15,
+        "fn": 2700,
+        "tn": 6498,
+        "false_positive_neutral": 4,
+        "false_positive_contradiction": 11,
+        "precision": 0.976708,
+        "precision_wilson_95": [
+          0.961928,
+          0.985835
+        ],
+        "recall": 0.188946,
+        "coverage": 0.065434,
+        "precision_gate_met": true
+      },
+      "exact_sequence": {
+        "selected": 8,
+        "tp": 8,
+        "fp": 0,
+        "fn": 3321,
+        "tn": 6513,
+        "false_positive_neutral": 0,
+        "false_positive_contradiction": 0,
+        "precision": 1.0,
+        "precision_wilson_95": [
+          0.675592,
+          1
+        ],
+        "recall": 0.002403,
+        "coverage": 0.000813,
+        "precision_gate_met": false
+      }
+    }
+  },
+  "selection_from_validation": "overlap_1.00",
+  "held_out_test": {
+    "sha256": "4696deda851c4d2385f26b58f2e13f9ed9f08ea7b42a3f4c2b97a9d08448878c",
+    "rows_total": 10000,
+    "excluded_no_consensus": 176,
+    "n": 9824,
+    "gold_counts": {
+      "neutral": 3219,
+      "entailment": 3368,
+      "contradiction": 3237
+    },
+    "models": {
+      "overlap_0.50": {
+        "selected": 4482,
+        "tp": 2312,
+        "fp": 2170,
+        "fn": 1056,
+        "tn": 4286,
+        "false_positive_neutral": 1197,
+        "false_positive_contradiction": 973,
+        "precision": 0.515841,
+        "precision_wilson_95": [
+          0.501203,
+          0.530452
+        ],
+        "recall": 0.686461,
+        "coverage": 0.45623,
+        "precision_gate_met": false
+      },
+      "overlap_0.75": {
+        "selected": 1480,
+        "tp": 1091,
+        "fp": 389,
+        "fn": 2277,
+        "tn": 6067,
+        "false_positive_neutral": 228,
+        "false_positive_contradiction": 161,
+        "precision": 0.737162,
+        "precision_wilson_95": [
+          0.714143,
+          0.758953
+        ],
+        "recall": 0.323931,
+        "coverage": 0.150651,
+        "precision_gate_met": false
+      },
+      "overlap_1.00": {
+        "selected": 655,
+        "tp": 631,
+        "fp": 24,
+        "fn": 2737,
+        "tn": 6432,
+        "false_positive_neutral": 13,
+        "false_positive_contradiction": 11,
+        "precision": 0.963359,
+        "precision_wilson_95": [
+          0.946059,
+          0.975255
+        ],
+        "recall": 0.187352,
+        "coverage": 0.066673,
+        "precision_gate_met": false
+      },
+      "exact_sequence": {
+        "selected": 2,
+        "tp": 2,
+        "fp": 0,
+        "fn": 3366,
+        "tn": 6456,
+        "false_positive_neutral": 0,
+        "false_positive_contradiction": 0,
+        "precision": 1.0,
+        "precision_wilson_95": [
+          0.34238,
+          1
+        ],
+        "recall": 0.000594,
+        "coverage": 0.000204,
+        "precision_gate_met": false
+      }
+    }
+  },
+  "selected_held_out_gate_met": false,
+  "scope": "SNLI human-labelled sentence pairs; no model training; not GEO visibility or citation entailment on commercial web pages.",
+  "release_decision": "No production promotion. Independent GEO-domain outcome and passage review still required."
+}
