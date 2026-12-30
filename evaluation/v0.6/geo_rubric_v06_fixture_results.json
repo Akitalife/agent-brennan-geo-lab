@@ -1,0 +1,147 @@
+{
+  "schema": "geo-rubric-synthetic-v1",
+  "fixtureSHA256": "560b99ccd340eb227220238b4bee0f3e50abbe860c4ea0aa5b5f0b50e6c5986a",
+  "note": "Synthetic behavior tests only; not empirical outcome validation.",
+  "rows": [
+    {
+      "id": "complete-technical",
+      "expected": 100,
+      "oldEarned": 55,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "blocked",
+      "expected": null,
+      "oldEarned": 21,
+      "newTechnical": null,
+      "newOverall": null,
+      "coverage": 0,
+      "bounds": [
+        0,
+        100
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "rate-limited",
+      "expected": null,
+      "oldEarned": 21,
+      "newTechnical": null,
+      "newOverall": null,
+      "coverage": 0,
+      "bounds": [
+        0,
+        100
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "noindex",
+      "expected": 39,
+      "oldEarned": 50,
+      "newTechnical": 39,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        39,
+        39
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "missing-canonical",
+      "expected": null,
+      "oldEarned": 53,
+      "newTechnical": null,
+      "newOverall": null,
+      "coverage": 80,
+      "bounds": [
+        59,
+        100
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "crawler-block",
+      "expected": 69,
+      "oldEarned": 54,
+      "newTechnical": 69,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        69,
+        69
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "empty-html-text",
+      "expected": 49,
+      "oldEarned": 52,
+      "newTechnical": 49,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        49,
+        49
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "contradictory-citation",
+      "expected": 100,
+      "oldEarned": 45,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "grounding": "INCONSISTENT",
+      "pass": true
+    },
+    {
+      "id": "no-search",
+      "expected": 100,
+      "oldEarned": 38,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    },
+    {
+      "id": "different-query",
+      "expected": 100,
+      "oldEarned": 38,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "grounding": "UNMEASURED",
+      "pass": true
+    }
+  ]
+}
