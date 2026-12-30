@@ -1,0 +1,449 @@
+{
+  "schema": "geo-rubric-cap-matrix-v1",
+  "scope": "All 32 abstract single-cluster binary combinations; dependency-constrained live outcomes may be partial.",
+  "weights": {
+    "fetch": 25,
+    "index": 25,
+    "canonical": 20,
+    "crawl": 15,
+    "readable": 15
+  },
+  "caps": {
+    "fetch": 29,
+    "index": 39,
+    "canonical": 59,
+    "crawl": 69,
+    "readable": 49
+  },
+  "rows": [
+    {
+      "failed": [],
+      "rawMaximum": 100,
+      "minimumCap": 100,
+      "reachableMaximum": 100,
+      "capBinds": false,
+      "bindingGates": []
+    },
+    {
+      "failed": [
+        "fetch"
+      ],
+      "rawMaximum": 75,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index"
+      ],
+      "rawMaximum": 75,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index"
+      ],
+      "rawMaximum": 50,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "canonical"
+      ],
+      "rawMaximum": 80,
+      "minimumCap": 59,
+      "reachableMaximum": 59,
+      "capBinds": true,
+      "bindingGates": [
+        "canonical"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "canonical"
+      ],
+      "rawMaximum": 55,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "canonical"
+      ],
+      "rawMaximum": 55,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "canonical"
+      ],
+      "rawMaximum": 30,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "crawl"
+      ],
+      "rawMaximum": 85,
+      "minimumCap": 69,
+      "reachableMaximum": 69,
+      "capBinds": true,
+      "bindingGates": [
+        "crawl"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "crawl"
+      ],
+      "rawMaximum": 60,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "crawl"
+      ],
+      "rawMaximum": 60,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "crawl"
+      ],
+      "rawMaximum": 35,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "canonical",
+        "crawl"
+      ],
+      "rawMaximum": 65,
+      "minimumCap": 59,
+      "reachableMaximum": 59,
+      "capBinds": true,
+      "bindingGates": [
+        "canonical"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "canonical",
+        "crawl"
+      ],
+      "rawMaximum": 40,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "canonical",
+        "crawl"
+      ],
+      "rawMaximum": 40,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "canonical",
+        "crawl"
+      ],
+      "rawMaximum": 15,
+      "minimumCap": 29,
+      "reachableMaximum": 15,
+      "capBinds": false,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "readable"
+      ],
+      "rawMaximum": 85,
+      "minimumCap": 49,
+      "reachableMaximum": 49,
+      "capBinds": true,
+      "bindingGates": [
+        "readable"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "readable"
+      ],
+      "rawMaximum": 60,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "readable"
+      ],
+      "rawMaximum": 60,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "readable"
+      ],
+      "rawMaximum": 35,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "canonical",
+        "readable"
+      ],
+      "rawMaximum": 65,
+      "minimumCap": 49,
+      "reachableMaximum": 49,
+      "capBinds": true,
+      "bindingGates": [
+        "readable"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "canonical",
+        "readable"
+      ],
+      "rawMaximum": 40,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "canonical",
+        "readable"
+      ],
+      "rawMaximum": 40,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "canonical",
+        "readable"
+      ],
+      "rawMaximum": 15,
+      "minimumCap": 29,
+      "reachableMaximum": 15,
+      "capBinds": false,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 70,
+      "minimumCap": 49,
+      "reachableMaximum": 49,
+      "capBinds": true,
+      "bindingGates": [
+        "readable"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 45,
+      "minimumCap": 29,
+      "reachableMaximum": 29,
+      "capBinds": true,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 45,
+      "minimumCap": 39,
+      "reachableMaximum": 39,
+      "capBinds": true,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 20,
+      "minimumCap": 29,
+      "reachableMaximum": 20,
+      "capBinds": false,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "canonical",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 50,
+      "minimumCap": 49,
+      "reachableMaximum": 49,
+      "capBinds": true,
+      "bindingGates": [
+        "readable"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "canonical",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 25,
+      "minimumCap": 29,
+      "reachableMaximum": 25,
+      "capBinds": false,
+      "bindingGates": [
+        "fetch"
+      ]
+    },
+    {
+      "failed": [
+        "index",
+        "canonical",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 25,
+      "minimumCap": 39,
+      "reachableMaximum": 25,
+      "capBinds": false,
+      "bindingGates": [
+        "index"
+      ]
+    },
+    {
+      "failed": [
+        "fetch",
+        "index",
+        "canonical",
+        "crawl",
+        "readable"
+      ],
+      "rawMaximum": 0,
+      "minimumCap": 29,
+      "reachableMaximum": 0,
+      "capBinds": false,
+      "bindingGates": [
+        "fetch"
+      ]
+    }
+  ]
+}

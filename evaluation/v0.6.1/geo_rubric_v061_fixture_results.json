@@ -1,0 +1,227 @@
+{
+  "schema": "geo-rubric-synthetic-v1.1",
+  "fixtureSHA256": "560b99ccd340eb227220238b4bee0f3e50abbe860c4ea0aa5b5f0b50e6c5986a",
+  "note": "Synthetic behavior tests only; not empirical outcome validation.",
+  "rows": [
+    {
+      "id": "complete-technical",
+      "expected": 100,
+      "oldEarned": 55,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        100,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "blocked",
+      "expected": null,
+      "oldEarned": 21,
+      "newTechnical": null,
+      "newOverall": null,
+      "coverage": 0,
+      "bounds": [
+        0,
+        100
+      ],
+      "technicalStatus": "PARTIAL",
+      "checksMeasured": 0,
+      "checksTotal": 5,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "rate-limited",
+      "expected": null,
+      "oldEarned": 21,
+      "newTechnical": null,
+      "newOverall": null,
+      "coverage": 0,
+      "bounds": [
+        0,
+        100
+      ],
+      "technicalStatus": "PARTIAL",
+      "checksMeasured": 0,
+      "checksTotal": 5,
+      "rawBounds": [
+        0,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "noindex",
+      "expected": 39,
+      "oldEarned": 50,
+      "newTechnical": 39,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        39,
+        39
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        75,
+        75
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "missing-canonical",
+      "expected": null,
+      "oldEarned": 53,
+      "newTechnical": null,
+      "newOverall": null,
+      "coverage": 80,
+      "bounds": [
+        59,
+        100
+      ],
+      "technicalStatus": "PARTIAL",
+      "checksMeasured": 4,
+      "checksTotal": 5,
+      "rawBounds": [
+        80,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "crawler-block",
+      "expected": 69,
+      "oldEarned": 54,
+      "newTechnical": 69,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        69,
+        69
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        85,
+        85
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "empty-html-text",
+      "expected": 49,
+      "oldEarned": 52,
+      "newTechnical": 49,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        49,
+        49
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        85,
+        85
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "contradictory-citation",
+      "expected": 100,
+      "oldEarned": 45,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        100,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "INCONSISTENT",
+      "pass": true
+    },
+    {
+      "id": "no-search",
+      "expected": 100,
+      "oldEarned": 38,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        100,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    },
+    {
+      "id": "different-query",
+      "expected": 100,
+      "oldEarned": 38,
+      "newTechnical": 100,
+      "newOverall": null,
+      "coverage": 100,
+      "bounds": [
+        100,
+        100
+      ],
+      "technicalStatus": "COMPLETE",
+      "checksMeasured": 5,
+      "checksTotal": 5,
+      "rawBounds": [
+        100,
+        100
+      ],
+      "grounding": "UNSCORED_SYNTHESIS",
+      "integrity": "NOT_ADJUDICATED",
+      "pass": true
+    }
+  ]
+}
