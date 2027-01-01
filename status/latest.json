@@ -3,8 +3,8 @@
   "service": "Agent Brennan GEO",
   "measurement_type": "first-party sampled public endpoint availability; not contractual SLA or continuous uptime",
   "sample_window_utc": {
-    "start": "2027-01-01T12:28:28.035963Z",
-    "end": "2027-01-01T12:28:38.695071Z"
+    "start": "2027-01-01T16:12:51.845198Z",
+    "end": "2027-01-01T16:13:06.421659Z"
   },
   "checks": [
     {
@@ -13,7 +13,7 @@
       "http_status": 200,
       "status": "observed_available",
       "validation": "HTTP 200 and expected dashboard identity",
-      "latency_ms": 3673
+      "latency_ms": 7751
     },
     {
       "id": "catalogue",
@@ -21,7 +21,7 @@
       "http_status": 200,
       "status": "observed_available",
       "validation": "HTTP 200 and valid nonempty catalogue JSON",
-      "latency_ms": 1527
+      "latency_ms": 1674
     },
     {
       "id": "mcp-v3",
@@ -29,12 +29,12 @@
       "http_status": 200,
       "status": "observed_available",
       "validation": "Initialize and list succeeded; 12 tools; read-only hints 12/12.",
-      "latency_ms": 5459
+      "latency_ms": 5152
     }
   ],
   "planned_window_days": 30,
   "planned_check_interval_hours": 4,
-  "scheduled_samples_completed": 16,
+  "scheduled_samples_completed": 17,
   "scheduled_samples_missed": 2,
   "initial_checkpoint_excluded_from_scheduled_rate": true,
   "limitations": [
@@ -667,28 +667,61 @@
           "latency_ms": 5459
         }
       ]
+    },
+    {
+      "scheduled_utc": "2027-01-01T16:00:00Z",
+      "sample_window_utc": {
+        "start": "2027-01-01T16:12:51.845198Z",
+        "end": "2027-01-01T16:13:06.421659Z"
+      },
+      "checks": [
+        {
+          "id": "dashboard",
+          "url": "https://geo.agentbrennan.com/platform",
+          "http_status": 200,
+          "status": "observed_available",
+          "validation": "HTTP 200 and expected dashboard identity",
+          "latency_ms": 7751
+        },
+        {
+          "id": "catalogue",
+          "url": "https://geo.agentbrennan.com/api/v1/geo-catalogue",
+          "http_status": 200,
+          "status": "observed_available",
+          "validation": "HTTP 200 and valid nonempty catalogue JSON",
+          "latency_ms": 1674
+        },
+        {
+          "id": "mcp-v3",
+          "url": "https://geo.agentbrennan.com/mcp/v3",
+          "http_status": 200,
+          "status": "observed_available",
+          "validation": "Initialize and list succeeded; 12 tools; read-only hints 12/12.",
+          "latency_ms": 5152
+        }
+      ]
     }
   ],
   "endpoint_summary": {
     "dashboard": {
-      "observed_available": 16,
+      "observed_available": 17,
       "observed_unavailable": 0,
       "unmeasured": 2,
-      "measured": 16,
+      "measured": 17,
       "sampled_fraction": 1
     },
     "catalogue": {
-      "observed_available": 16,
+      "observed_available": 17,
       "observed_unavailable": 0,
       "unmeasured": 2,
-      "measured": 16,
+      "measured": 17,
       "sampled_fraction": 1
     },
     "mcp-v3": {
-      "observed_available": 16,
+      "observed_available": 17,
       "observed_unavailable": 0,
       "unmeasured": 2,
-      "measured": 16,
+      "measured": 17,
       "sampled_fraction": 1
     }
   }
