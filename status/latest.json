@@ -3,39 +3,36 @@
   "service": "Agent Brennan GEO",
   "measurement_type": "first-party sampled public endpoint availability; not contractual SLA or continuous uptime",
   "sample_window_utc": {
-    "start": "2027-01-01T00:12:51.970301Z",
-    "end": "2027-01-01T00:12:58.023962Z"
+    "start": "2027-01-01T04:12:23.338344Z",
+    "end": "2027-01-01T04:17:43.913Z"
   },
   "checks": [
     {
       "id": "dashboard",
       "url": "https://geo.agentbrennan.com/platform",
-      "http_status": 200,
-      "status": "observed_available",
-      "validation": "HTTP 200 and expected dashboard identity",
-      "latency_ms": 2606
+      "http_status": null,
+      "status": "unmeasured",
+      "validation": "Measurement environment could not be prepared; no endpoint request completed."
     },
     {
       "id": "catalogue",
       "url": "https://geo.agentbrennan.com/api/v1/geo-catalogue",
-      "http_status": 200,
-      "status": "observed_available",
-      "validation": "HTTP 200 and valid nonempty catalogue JSON",
-      "latency_ms": 2585
+      "http_status": null,
+      "status": "unmeasured",
+      "validation": "Measurement environment could not be prepared; no endpoint request completed."
     },
     {
       "id": "mcp-v3",
       "url": "https://geo.agentbrennan.com/mcp/v3",
-      "http_status": 200,
-      "status": "observed_available",
-      "validation": "Initialize and list succeeded; 12 tools; read-only hints 12/12.",
-      "latency_ms": 6015
+      "http_status": null,
+      "status": "unmeasured",
+      "validation": "Measurement environment could not be prepared; no endpoint request completed."
     }
   ],
   "planned_window_days": 30,
   "planned_check_interval_hours": 4,
   "scheduled_samples_completed": 14,
-  "scheduled_samples_missed": 1,
+  "scheduled_samples_missed": 2,
   "initial_checkpoint_excluded_from_scheduled_rate": true,
   "limitations": [
     "Individual endpoint check only; downstream research and provider availability not measured",
@@ -571,27 +568,57 @@
           "latency_ms": 6015
         }
       ]
+    },
+    {
+      "scheduled_utc": "2027-01-01T04:00:00Z",
+      "sample_window_utc": {
+        "start": "2027-01-01T04:12:23.338344Z",
+        "end": "2027-01-01T04:17:43.913Z"
+      },
+      "checks": [
+        {
+          "id": "dashboard",
+          "url": "https://geo.agentbrennan.com/platform",
+          "http_status": null,
+          "status": "unmeasured",
+          "validation": "Measurement environment could not be prepared; no endpoint request completed."
+        },
+        {
+          "id": "catalogue",
+          "url": "https://geo.agentbrennan.com/api/v1/geo-catalogue",
+          "http_status": null,
+          "status": "unmeasured",
+          "validation": "Measurement environment could not be prepared; no endpoint request completed."
+        },
+        {
+          "id": "mcp-v3",
+          "url": "https://geo.agentbrennan.com/mcp/v3",
+          "http_status": null,
+          "status": "unmeasured",
+          "validation": "Measurement environment could not be prepared; no endpoint request completed."
+        }
+      ]
     }
   ],
   "endpoint_summary": {
     "dashboard": {
       "observed_available": 14,
       "observed_unavailable": 0,
-      "unmeasured": 1,
+      "unmeasured": 2,
       "measured": 14,
       "sampled_fraction": 1
     },
     "catalogue": {
       "observed_available": 14,
       "observed_unavailable": 0,
-      "unmeasured": 1,
+      "unmeasured": 2,
       "measured": 14,
       "sampled_fraction": 1
     },
     "mcp-v3": {
       "observed_available": 14,
       "observed_unavailable": 0,
-      "unmeasured": 1,
+      "unmeasured": 2,
       "measured": 14,
       "sampled_fraction": 1
     }
