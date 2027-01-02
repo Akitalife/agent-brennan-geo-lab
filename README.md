@@ -8,6 +8,8 @@
 
 ## Measure it. Reproduce it. Challenge it.
 
+- **[From being listed to being recommended (1 January 2027)](research/90-answer-study-20270101/README.md)**: 90 participant-operated ChatGPT Search answers, 30 fixed UK questions repeated three times. Public pseudonymised coded observations, exact questions, offline reproduction of 154 aggregate values and transparent scope sensitivities. Observational, not peer reviewed.
+
 - **[Same questions, different AI recommendations (29 December)](research/three-batch-20261229/README.md)**: three participant-reported 18-question batches, anonymised counts, documented retrieval failures and reproducible overlap analysis. Separate exploratory method, not independent single-question repetitions.
 
 We study how consumer AI search answers discover, name, recommend and link to businesses. We distinguish observed evidence from estimates and separate native AI answer observations, API samples, ordinary web retrieval and first-party search performance.
@@ -51,9 +53,9 @@ No network or credentials are required for the validator. The blank CSVs are tem
 | Pillar | What you can use |
 |---|---|
 | Intelligence | Current GEO developments and dated evidence |
-| Knowledge | Practical, source-linked education |
-| Research & evidence | Frozen questions, observations and reproducible analysis |
-| Practical GEO audits | Free website and AI search evidence checks |
+| Research | Practical, source-linked education and investigation |
+| Evidence | Frozen questions, observations and reproducible analysis |
+| Action | Evidence-led website and AI search improvements |
 
 ## Contribute and follow
 
